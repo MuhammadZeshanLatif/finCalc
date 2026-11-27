@@ -7,7 +7,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   home: [
     {
       q: "What is FinanceCalculator?",
-      a: "FinanceCalculator is a free suite of online financial and utility calculators—interest, loans, mortgage, EMI, VAT, tax estimates, currency, BMI, and a scientific calculator—available in English and Russian.",
+      a: "FinanceCalculator is a free suite of online financial and utility calculators—interest, loans, mortgage, EMI, VAT, tax estimates, currency, BMI, and a scientific calculator, with practical money guides on the blog.",
     },
     {
       q: "Is FinanceCalculator free to use?",
@@ -41,7 +41,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   about: [
     {
       q: "What is FinanceCalculator?",
-      a: "A free suite of online calculators for interest, loans, savings, mortgage, EMI, VAT, tax estimates, currency, BMI, and scientific math, with articles and bilingual English/Russian support.",
+      a: "A free suite of online calculators for interest, loans, savings, mortgage, EMI, VAT, tax estimates, currency, BMI, and scientific math, plus guides that walk through worked examples.",
     },
     {
       q: "Does FinanceCalculator give financial advice?",

@@ -21,9 +21,14 @@ if (!preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $slug)) fc_not_found();
 
 $rows = fc_fetch_posts(['slug' => 'eq.' . $slug, 'limit' => 1]);
 if ($rows === null) {
-  // Supabase unreachable: hand over to the client app, which retries the fetch itself.
+  // Supabase unreachable. Every built-in guide is prerendered, so only admin-dashboard posts reach
+  // this line. Serving the SPA shell here returned 200 + the homepage for any made-up /blog/<slug>
+  // (soft 404s). A 503 tells crawlers to come back later without indexing the error page.
+  http_response_code(503);
+  header('Retry-After: 3600');
   header('Cache-Control: no-store');
-  readfile(__DIR__ . '/index.html');
+  header('X-Robots-Tag: noindex');
+  readfile(__DIR__ . '/404.html');
   exit;
 }
 // Draft, scheduled (not yet due) or deleted: not public.

@@ -167,3 +167,16 @@ All 150 articles are saved as **drafts**. Publish slowly (for example 3–5 a we
 | 148 | bmi-vs-body-fat-percentage | bmi vs body fat | Comparison | Health & Lifestyle Math | bmi | B |
 | 149 | vat-registration-threshold-math | vat on freelance invoices | How-to | Taxes | vat | C |
 | 150 | inflation-calculator-explained | how to calculate inflation | How-to | Personal Finance | interest | B |
+
+## Addition, November 28, 2026: article 151
+
+| # | Slug | Primary keyword | Intent | Cluster | Calculator | Priority |
+|---|---|---|---|---|---|---|
+| 151 | mortgage-on-a-400k-house | mortgage on a 400k house | Info / decision (price-specific payment lookup) | Mortgages | mortgage | A |
+
+- **Status:** drafted (`content/blog-drafts/mortgage-on-a-400k-house.md`, images built in `content/blog-drafts/images/mortgage-on-a-400k-house/`). Not pushed to the CMS: the Supabase host did not resolve on Nov 28, 2026, so `npm run blog:draft` cannot run until the project is restored. Push as **draft** only.
+- **Secondaries and sections:** "400k mortgage payment" / "monthly payment on a 400k house" (short-answer table), "400k mortgage with 20 down" (PITI breakdown, FAQ), "400k mortgage at 7 percent" / "at 6 percent" (rate tables), "400k mortgage 15 vs 30 year" (15 vs 30 section), "how much income for a 400k house" (income section, FAQ).
+- **Evidence (no Semrush/Ahrefs access this run, so no volume or KD):** Google autocomplete (en, gl=us) on Nov 28, 2026 returned "mortgage on a 400k house with 20 down / 50k down / 100k down / 3.5 down / no down payment", "400k mortgage payment at 6 percent / 7 percent / 30 years", "how much income for a 400k mortgage / house". "how much is a mortgage on a" autocompletes to 300k, 500k, 200k, 400k, 600k first, so 300k and 500k are natural follow-up articles reusing this template with fresh numbers.
+- **SERP (Bing, US, region unverified, Nov 28, 2026):** Zillow, Finder, mortgagecalculator.org, calculator.net, TheStreet, Chase and calculator sites. Chase still assumes 6%; the gap we fill is current-rate tables across six down-payment levels, FHA vs conventional, income needed and PMI end dates.
+- **Overlap check:** distinct from `how-much-house-can-i-afford` (budget → price), `how-much-house-on-100k-salary` (salary → price), `how-interest-rate-affects-mortgage-payment` (rate sensitivity in general) and the live `mortgage-payment-calculator-guide` (how payments work). This page answers a fixed price → payment question and links to those for depth.
+- **Facts used:** Freddie Mac PMMS 30-yr 7.21%, 15-yr 6.54% (week of Nov 25, 2026); NAR median existing-home price $416,700 (Oct 2026, released Nov 12, 2026); FHA 3.5% / 1.75% UFMIP / 0.55% MIP and PMI ranges from `_facts-2026.md` and the FHA draft. Property tax 1% and insurance $1,800/yr are labeled assumptions. Re-check the rate before publishing.
