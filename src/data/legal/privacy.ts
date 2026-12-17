@@ -1,7 +1,7 @@
 import type { LegalDocument } from "./types";
 
-const SITE = "https://financcalculators.com";
-const EMAIL = "contact@financcalculators.com";
+const SITE = "https://thegagcalculator.com";
+const EMAIL = "contact@thegagcalculator.com";
 
 export const privacyPolicy: Record<"en", LegalDocument> = {
   en: {
@@ -9,13 +9,13 @@ export const privacyPolicy: Record<"en", LegalDocument> = {
     lastUpdated: "October 26, 2026",
     lastUpdatedIso: "2026-10-26",
     intro:
-      "FinanceCalculator (“we”, “us”, “our”) operates the website financcalculators.com (the “Website” or “Site”). This Privacy Policy explains what information we collect, how we and our advertising partners use cookies and similar technologies, who we share information with, and the choices and rights you have. Calculator inputs are processed in your browser, and you never need an account to use our tools.",
+      "The GAG Calculator (“we”, “us”, “our”) operates the website thegagcalculator.com (the “Website” or “Site”). This Privacy Policy explains what information we collect, how we and our advertising partners use cookies and similar technologies, who we share information with, and the choices and rights you have. Calculator inputs are processed in your browser, and you never need an account to use our tools.",
     sections: [
       {
         id: "who-we-are",
         title: "Who we are and how to contact us",
         paragraphs: [
-          `FinanceCalculator is an independent website that publishes free financial, math and everyday calculators together with educational articles. For any privacy question or request, email us at ${EMAIL} or use our [contact page](/contact).`,
+          `The GAG Calculator is an independent website that publishes free financial, math and everyday calculators together with educational articles. For any privacy question or request, email us at ${EMAIL} or use our [contact page](/contact).`,
         ],
       },
       {

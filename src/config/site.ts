@@ -1,4 +1,4 @@
-export const SITE_NAME = "FinanceCalculator";
+export const SITE_NAME = "The GAG Calculator";
 
 /** Site logo (navbar, hero, structured data). */
 export const SITE_LOGO_URL = "/logo.webp";
@@ -24,7 +24,7 @@ export const OFFICIAL_SOCIAL_REDDIT = "https://www.reddit.com/user/fincalculat";
 export function getSiteUrl(): string {
   const u = import.meta.env.VITE_SITE_URL as string | undefined;
   if (u && /^https?:\/\//i.test(u)) return u.replace(/\/+$/, "");
-  return "https://financcalculators.com";
+  return "https://thegagcalculator.com";
 }
 
 /** Absolute OG / Twitter image URL (optional). Falls back to `{site}/og-image.webp`. */
@@ -35,7 +35,7 @@ export function getOgImageUrl(): string {
 }
 
 export function getOgImageAlt(): string {
-  return "FinanceCalculator — free online financial calculators";
+  return "The GAG Calculator — free online financial calculators";
 }
 
 export function getOrgName(): string {
@@ -47,7 +47,7 @@ export function getOrgName(): string {
 export function getContactEmail(): string {
   const e = import.meta.env.VITE_CONTACT_EMAIL as string | undefined;
   if (e && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)) return e;
-  return "contact@financcalculators.com";
+  return "contact@thegagcalculator.com";
 }
 
 /** @handles without @ for twitter:site / twitter:creator */

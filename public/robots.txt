@@ -139,4 +139,4 @@ Allow: /
 User-agent: RubiconProject
 Allow: /
 
-Sitemap: https://financcalculators.com/sitemap.xml
+Sitemap: https://thegagcalculator.com/sitemap.xml

@@ -1,5 +1,5 @@
 ﻿-- ============================================================
--- FinanceCalculator (financcalculators.com) — Supabase schema
+-- The GAG Calculator (thegagcalculator.com) — Supabase schema
 -- Run this ENTIRE file once in: Supabase Dashboard → SQL Editor → New query
 --
 -- Project: ehnpcdnkagkmgmtopwkx

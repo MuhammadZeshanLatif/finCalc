@@ -9,7 +9,7 @@
     <html lang="en">
       <head>
         <meta charset="UTF-8" />
-        <title>FinanceCalculator Sitemap</title>
+        <title>The GAG Calculator Sitemap</title>
         <style>
           body { font-family: Arial, sans-serif; margin: 24px; color: #1f2937; }
           h1 { margin: 0 0 8px; font-size: 24px; }
@@ -24,7 +24,7 @@
         </style>
       </head>
       <body>
-        <h1>FinanceCalculator Sitemap</h1>
+        <h1>The GAG Calculator Sitemap</h1>
         <p>
           URLs:
           <strong><xsl:value-of select="count(s:urlset/s:url)" /></strong>

@@ -23,7 +23,7 @@
 //   secondaryKeywords: discount points, buy down rate
 //   tags: Mortgages, Interest Rates
 //   calcLink: mortgage
-//   author: FinanceCalculator Editorial Team
+//   author: The GAG Calculator Editorial Team
 //   heroImage: images/how-mortgage-points-work/hero.webp
 //   heroAlt: Describe what the hero image shows
 //   ---
@@ -41,7 +41,7 @@ const CATEGORIES = [
   "Budgeting", "Credit", "Calculators & Math", "Health & Lifestyle Math", "Personal Finance",
 ];
 const CALC_LINKS = ["", "basic", "interest", "deposit", "loan", "mortgage", "days", "vat", "emi", "bmi", "tax", "currency", "salestax", "ti84", "desmos"];
-const DEFAULT_AUTHOR = "FinanceCalculator Editorial Team";
+const DEFAULT_AUTHOR = "The GAG Calculator Editorial Team";
 const MIME = { ".webp": "image/webp", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg" };
 
 const args = process.argv.slice(2);

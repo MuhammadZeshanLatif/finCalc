@@ -28,6 +28,17 @@ function fc_fetch_posts(array $query) {
   curl_close($curl);
   $rows = json_decode($body ?: 'null', true);
   if ($status !== 200 || !is_array($rows)) return null;
+  $fields = ['title', 'excerpt', 'content', 'author', 'image', 'image_alt', 'og_image',
+             'seo_title', 'seo_description', 'social_description', 'canonical_url'];
+  foreach ($rows as &$row) {
+    foreach ($fields as $field) {
+      if (!isset($row[$field])) continue;
+      $value = preg_replace('~(?<![\w.-])(?:www\.)?(?:financcalculators\.com|fin-calc(?:-eight-omega)?\.vercel\.app)(?![\w-]|\.[\w-])~i',
+                            'thegagcalculator.com', $row[$field]);
+      $row[$field] = preg_replace('~\bFinanceCalculator\b~', 'The GAG Calculator', $value);
+    }
+  }
+  unset($row);
   return $rows;
 }
 
@@ -166,7 +177,7 @@ function unlink_dead_blog_links($html) {
   if ($rows === null) return $html; // Supabase unreachable: leave links as they are.
   $live = [];
   foreach ($rows as $row) $live[$row['slug']] = true;
-  return preg_replace_callback('~<a href="(?:https://financcalculators\.com)?/blog/([a-z0-9-]+)/?(?:#[^"]*)?"[^>]*>([\s\S]*?)</a>~', function ($m) use ($live) {
+  return preg_replace_callback('~<a href="(?:https://thegagcalculator\.com)?/blog/([a-z0-9-]+)/?(?:#[^"]*)?"[^>]*>([\s\S]*?)</a>~', function ($m) use ($live) {
     $slug = $m[1];
     if (isset($live[$slug]) || is_file(__DIR__ . '/blog/' . $slug . '/index.html')) return $m[0];
     return $m[2];

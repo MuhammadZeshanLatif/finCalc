@@ -6,21 +6,21 @@ export type SeoHowTo = { name: string; description: string; steps: string[] };
 const FAQ_EN: Record<string, SeoFaq[]> = {
   home: [
     {
-      q: "What is FinanceCalculator?",
-      a: "FinanceCalculator is a free suite of online financial and utility calculators—interest, loans, mortgage, EMI, VAT, tax estimates, currency, BMI, and a scientific calculator, with practical money guides on the blog.",
+      q: "What is The GAG Calculator?",
+      a: "The GAG Calculator is a free suite of online financial and utility calculators—interest, loans, mortgage, EMI, VAT, tax estimates, currency, BMI, and a scientific calculator, with practical money guides on the blog.",
     },
     {
-      q: "Is FinanceCalculator free to use?",
-      a: "Yes. All calculators on FinanceCalculator are free to use in your browser. We do not charge for access to the tools.",
+      q: "Is The GAG Calculator free to use?",
+      a: "Yes. All calculators on The GAG Calculator are free to use in your browser. We do not charge for access to the tools.",
     },
     {
-      q: "Does FinanceCalculator provide financial or tax advice?",
+      q: "Does The GAG Calculator provide financial or tax advice?",
       a: "No. Results are for educational and planning purposes only. Always confirm figures with a qualified professional before making financial or tax decisions.",
     },
   ],
   blog: [
     {
-      q: "What topics does the FinanceCalculator blog cover?",
+      q: "What topics does the The GAG Calculator blog cover?",
       a: "Long-form guides on saving, debt, mortgages, tax brackets, VAT, travel FX, and health-cost context for BMI—each with a table of contents, cited sources, optional video, and links to the matching free calculator.",
     },
     {
@@ -30,7 +30,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   ],
   contact: [
     {
-      q: "How can I contact FinanceCalculator?",
+      q: "How can I contact The GAG Calculator?",
       a: "Use the contact form on this page to send a message. We read feedback about bugs, ideas, and partnerships.",
     },
     {
@@ -40,11 +40,11 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   ],
   about: [
     {
-      q: "What is FinanceCalculator?",
+      q: "What is The GAG Calculator?",
       a: "A free suite of online calculators for interest, loans, savings, mortgage, EMI, VAT, tax estimates, currency, BMI, and scientific math, plus guides that walk through worked examples.",
     },
     {
-      q: "Does FinanceCalculator give financial advice?",
+      q: "Does The GAG Calculator give financial advice?",
       a: "No. Tools and blog posts are for education and planning. Confirm important decisions with qualified professionals.",
     },
     {
@@ -54,17 +54,17 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   ],
   privacy: [
     {
-      q: "What data does FinanceCalculator collect?",
+      q: "What data does The GAG Calculator collect?",
       a: "This policy describes typical website data such as logs and cookies. See the full text on this page for details.",
     },
     {
-      q: "Can I use FinanceCalculator without accepting marketing cookies?",
+      q: "Can I use The GAG Calculator without accepting marketing cookies?",
       a: "Core calculators work in your browser; third-party ad cookies depend on your browser settings and applicable consent flows.",
     },
   ],
   terms: [
     {
-      q: "What are the FinanceCalculator terms of use?",
+      q: "What are the The GAG Calculator terms of use?",
       a: "The terms explain acceptable use of the website, disclaimers, and limitations of liability. Read the full document on this page.",
     },
     {
@@ -83,7 +83,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
     },
     {
       q: "Is my calculation history stored on a server?",
-      a: "History is kept in your browser session for convenience; it is not sent to FinanceCalculator as part of the calculator logic.",
+      a: "History is kept in your browser session for convenience; it is not sent to The GAG Calculator as part of the calculator logic.",
     },
   ],
   interest: [
@@ -97,7 +97,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
     },
     {
       q: "Will my bank match this exact number?",
-      a: "Not necessarily. Banks may use different day-count conventions, fees, or rounding. Use FinanceCalculator for estimates, not binding quotes.",
+      a: "Not necessarily. Banks may use different day-count conventions, fees, or rounding. Use The GAG Calculator for estimates, not binding quotes.",
     },
   ],
   deposit: [
@@ -125,7 +125,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
     },
     {
       q: "Is this an offer of credit?",
-      a: "No. FinanceCalculator is not a lender. All numbers are illustrative.",
+      a: "No. The GAG Calculator is not a lender. All numbers are illustrative.",
     },
   ],
   mortgage: [
@@ -194,14 +194,14 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
       a: "No. Muscle mass, age, and other factors matter. Talk to a healthcare provider for personal guidance.",
     },
     {
-      q: "Which units does FinanceCalculator use?",
+      q: "Which units does The GAG Calculator use?",
       a: "Weight in kilograms and height in centimeters, as labeled in the form.",
     },
   ],
   tax: [
     {
       q: "What does the tax calculator estimate?",
-      a: "It applies the simplified progressive model built into FinanceCalculator to your entered gross income—illustrative only.",
+      a: "It applies the simplified progressive model built into The GAG Calculator to your entered gross income—illustrative only.",
     },
     {
       q: "Will this match my real tax return?",
@@ -229,7 +229,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
   ti84: [
     {
       q: "Is this TI-84 calculator online free?",
-      a: "Yes. FinanceCalculator does not charge for this browser graphing tool. No account is required.",
+      a: "Yes. The GAG Calculator does not charge for this browser graphing tool. No account is required.",
     },
     {
       q: "Can I use it on the SAT or ACT instead of a real TI-84?",
@@ -263,7 +263,7 @@ const FAQ_EN: Record<string, SeoFaq[]> = {
     },
     {
       q: "Where can I read a full guide to graphing calculators?",
-      a: "Open the FinanceCalculator blog article “What Is a Graphing Calculator? A Complete Guide” for hardware vs apps, popular models, exams, and troubleshooting.",
+      a: "Open the The GAG Calculator blog article “What Is a Graphing Calculator? A Complete Guide” for hardware vs apps, popular models, exams, and troubleshooting.",
     },
   ],
   salestax: [

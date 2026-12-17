@@ -6,7 +6,7 @@ export const depositCalculatorGuideEn: BlogArticle = {
   articleSection: "Personal finance",
   slug: "deposit-calculator-savings-interest-guide",
   title: "Deposit Calculator: How to Project Savings Growth and Interest Earned",
-  metaTitle: "Deposit Calculator: Savings & APY Guide | FinanceCalculator",
+  metaTitle: "Deposit Calculator: Savings & APY Guide | The GAG Calculator",
   metaDescription:
     "Use a deposit calculator to project savings growth with monthly contributions, APY, and term. Step-by-step formula, worked example, and free online tool.",
   keywords:
@@ -15,14 +15,14 @@ export const depositCalculatorGuideEn: BlogArticle = {
     "A deposit calculator projects your balance from an opening amount, monthly contributions, rate, and term — with the math, a worked example, and our free tool.",
   datePublished: "2026-06-13",
   dateModified: "2026-06-13",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 11,
   hero: {
     src: "/blog/deposit-calculator-hero.svg",
     srcWebp: "/blog/deposit-calculator-hero.webp",
     alt: "Deposit calculator screen with $5,000 initial deposit, $200 monthly contribution, 5% rate, and projected $13,558 balance.",
     caption: "A deposit calculator combines opening balance, contributions, and interest into a projected savings total.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "deposit calculator",
@@ -56,7 +56,7 @@ export const depositCalculatorGuideEn: BlogArticle = {
     },
     {
       t: "p",
-      text: "FinanceCalculator’s deposit tool compounds monthly. Each period: accrued interest = current balance × (annual rate ÷ 12), then the balance becomes prior balance + accrued interest + monthly contribution. There is no separate compounding-frequency toggle because contributions already arrive monthly — matching how most savers fund accounts.",
+      text: "The GAG Calculator’s deposit tool compounds monthly. Each period: accrued interest = current balance × (annual rate ÷ 12), then the balance becomes prior balance + accrued interest + monthly contribution. There is no separate compounding-frequency toggle because contributions already arrive monthly — matching how most savers fund accounts.",
     },
     {
       t: "callout",
@@ -108,7 +108,7 @@ export const depositCalculatorGuideEn: BlogArticle = {
       srcWebp: "/blog/deposit-monthly-growth.webp",
       alt: "Stacked bar chart showing deposit balance growth by year with contributions and interest portions at 5% APY.",
       caption: "Contributions add steadily; interest grows as the balance base enlarges.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -141,7 +141,7 @@ export const depositCalculatorGuideEn: BlogArticle = {
     },
     {
       t: "p",
-      text: "Open the deposit page on FinanceCalculator, enter initial balance, monthly contribution, annual rate, term in years, and opening date. Results update live with a payment schedule, interest total, and balance chart. Toggle contribution to zero to compare a one-time CD, or raise the monthly amount to see how automation accelerates the curve.",
+      text: "Open the deposit page on The GAG Calculator, enter initial balance, monthly contribution, annual rate, term in years, and opening date. Results update live with a payment schedule, interest total, and balance chart. Toggle contribution to zero to compare a one-time CD, or raise the monthly amount to see how automation accelerates the curve.",
     },
     {
       t: "link",

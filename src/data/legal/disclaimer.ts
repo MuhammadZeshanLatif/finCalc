@@ -1,6 +1,6 @@
 import type { LegalDocument } from "./types";
 
-const EMAIL = "contact@financcalculators.com";
+const EMAIL = "contact@thegagcalculator.com";
 
 export const disclaimer: Record<"en", LegalDocument> = {
   en: {
@@ -8,14 +8,14 @@ export const disclaimer: Record<"en", LegalDocument> = {
     lastUpdated: "October 26, 2026",
     lastUpdatedIso: "2026-10-26",
     intro:
-      "FinanceCalculator publishes calculators and articles to help people understand money math. Please read this disclaimer before relying on anything you find on financcalculators.com.",
+      "The GAG Calculator publishes calculators and articles to help people understand money math. Please read this disclaimer before relying on anything you find on thegagcalculator.com.",
     sections: [
       {
         id: "educational-only",
         title: "Educational information, not advice",
         paragraphs: [
           "Everything on this Website, including calculator results, articles, examples, tables and charts, is general educational information. It is not financial, investment, tax, legal, accounting, insurance or medical advice, and it does not take your personal circumstances into account.",
-          "FinanceCalculator is not a bank, lender, broker, investment adviser, tax preparer or law firm. Nothing on the Website is an offer, recommendation or solicitation to buy, sell or borrow any product.",
+          "The GAG Calculator is not a bank, lender, broker, investment adviser, tax preparer or law firm. Nothing on the Website is an offer, recommendation or solicitation to buy, sell or borrow any product.",
           "Before making decisions about loans, mortgages, investments, taxes, retirement or insurance, talk to a qualified, licensed professional and check the official documents from your lender, plan provider or tax authority.",
         ],
       },
@@ -51,7 +51,7 @@ export const disclaimer: Record<"en", LegalDocument> = {
         id: "advertising-disclosure",
         title: "Advertising and affiliate disclosure",
         paragraphs: [
-          "The Website is free because it shows advertising. Ads are selected and served by third-party networks and do not represent an endorsement by FinanceCalculator. Advertisers have no influence over our articles or calculator results.",
+          "The Website is free because it shows advertising. Ads are selected and served by third-party networks and do not represent an endorsement by The GAG Calculator. Advertisers have no influence over our articles or calculator results.",
           "If an article ever contains affiliate links or sponsored content, it will be clearly labeled, and we may earn a commission at no extra cost to you.",
         ],
       },

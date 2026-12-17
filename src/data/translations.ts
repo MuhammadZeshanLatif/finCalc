@@ -5,7 +5,7 @@ function sameLocaleShape<const T extends { en: unknown }>(t: T): T {
 
 export const translations = sameLocaleShape({
   en: {
-    siteTitle: "FinanceCalculator",
+    siteTitle: "The GAG Calculator",
     siteSubtitle: "Professional Finance Calculators",
     home: "Home",
     blog: "Blogs",
@@ -78,13 +78,13 @@ export const translations = sameLocaleShape({
       ti84:     { title: "TI-84 Plus CE Calculator Online Free",                            desc: "Use a TI-84 Plus CE graphing calculator free in your browser. Graph functions, use 2nd shortcuts & window settings — no download or login ever needed." },
       salestax: { title: "Sales Tax Calculator — Add or Remove Tax Instantly",              desc: "Calculate sales tax on any price in seconds. Add tax to a pre-tax price or extract tax from a total. Free online sales tax calculator — no sign-up needed." },
       desmos:   { title: "Free Graphing Calculator Online",                                 desc: "Graph up to six functions in your browser: zoom, pan, trace, and a numeric table. No download or sign-up — runs locally like a Desmos-style tool." },
-      about:    { title: "About FinanceCalculator — Free Finance Calculators Online",       desc: "11+ free financial & scientific calculators. Educational articles, transparent privacy policy, and tools that run in your browser — no sign-up required." },
-      contact:  { title: "Contact FinanceCalculator — Feedback & Support",                  desc: "Reach the FinanceCalculator team anytime. Send feedback, report a bug, or ask a question about our free calculators. We reply within 24 hours — always welcome." },
-      privacy:  { title: "Privacy Policy — FinanceCalculator",                              desc: "How FinanceCalculator uses cookies, Mediavine and Google advertising, analytics and contact messages, plus your US state and GDPR privacy rights and opt-outs." },
-      disclaimer: { title: "Disclaimer — Educational Use Only",                             desc: "FinanceCalculator results and articles are educational estimates, not financial, tax, legal or medical advice. Learn the assumptions and limits of our tools." },
-      "editorial-policy": { title: "Editorial Policy — How We Write and Review",           desc: "How FinanceCalculator researches, writes, fact-checks, updates and corrects its money guides and calculators, and keeps advertising separate from editorial." },
-      terms:    { title: "Terms of Use — FinanceCalculator",                                desc: "FinanceCalculator results are for guidance only — not legal, tax, or medical advice. Read our plain-language terms before using figures for major financial decisions." },
-      blog:     { title: "Finance Blog — Free Calculators & Money Guides",                  desc: "Practical money guides, tax tips, EMI breakdowns & calculator tutorials — cited sources, plain English. Free financial insights from the FinanceCalculator team." },
+      about:    { title: "About The GAG Calculator — Free Finance Calculators Online",       desc: "11+ free financial & scientific calculators. Educational articles, transparent privacy policy, and tools that run in your browser — no sign-up required." },
+      contact:  { title: "Contact The GAG Calculator — Feedback & Support",                  desc: "Reach the The GAG Calculator team anytime. Send feedback, report a bug, or ask a question about our free calculators. We reply within 24 hours — always welcome." },
+      privacy:  { title: "Privacy Policy — The GAG Calculator",                              desc: "How The GAG Calculator uses cookies, Mediavine and Google advertising, analytics and contact messages, plus your US state and GDPR privacy rights and opt-outs." },
+      disclaimer: { title: "Disclaimer — Educational Use Only",                             desc: "The GAG Calculator results and articles are educational estimates, not financial, tax, legal or medical advice. Learn the assumptions and limits of our tools." },
+      "editorial-policy": { title: "Editorial Policy — How We Write and Review",           desc: "How The GAG Calculator researches, writes, fact-checks, updates and corrects its money guides and calculators, and keeps advertising separate from editorial." },
+      terms:    { title: "Terms of Use — The GAG Calculator",                                desc: "The GAG Calculator results are for guidance only — not legal, tax, or medical advice. Read our plain-language terms before using figures for major financial decisions." },
+      blog:     { title: "Finance Blog — Free Calculators & Money Guides",                  desc: "Practical money guides, tax tips, EMI breakdowns & calculator tutorials — cited sources, plain English. Free financial insights from the The GAG Calculator team." },
       notfound: { title: "Page Not Found",                                                desc: "The page you are looking for does not exist or has moved. Browse free mortgage, loan, EMI, interest, VAT, tax, and currency calculators from the home page." },
     },
     richArticleTitle: "Full guide: how it works, FAQs, and limits",
@@ -93,7 +93,7 @@ export const translations = sameLocaleShape({
     richSectionFaq: "Questions people often ask",
     richSectionLimits: "Accuracy, privacy, and when to call a professional",
     richLimitsBody:
-      "FinanceCalculator runs entirely in your browser: we do not receive your typed amounts as part of the calculation logic, and nothing here connects to your bank or tax authority. Numbers are produced from the formulas and simplifications coded into each tool—rounding, day-count rules, fees, tiered rates, local taxes, and contract fine print may differ in real life. This is not legal, tax, medical, or personalized investment advice. Before large decisions, confirm figures on official statements and speak with a qualified professional in your jurisdiction.",
+      "The GAG Calculator runs entirely in your browser: we do not receive your typed amounts as part of the calculation logic, and nothing here connects to your bank or tax authority. Numbers are produced from the formulas and simplifications coded into each tool—rounding, day-count rules, fees, tiered rates, local taxes, and contract fine print may differ in real life. This is not legal, tax, medical, or personalized investment advice. Before large decisions, confirm figures on official statements and speak with a qualified professional in your jurisdiction.",
     homeHeroLead: "Professional finance calculators — accurate and fast.",
     homeStatCalcNum: "11+",
     homeStatCalcLabel: "Calculators",

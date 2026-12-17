@@ -1,5 +1,5 @@
 ﻿-- ============================================================
--- FinanceCalculator — Blog CMS schema
+-- The GAG Calculator — Blog CMS schema
 -- Run this ENTIRE file once in: Supabase Dashboard → SQL Editor → New query
 --
 -- Same Supabase project as the contact form (ehnpcdnkagkmgmtopwkx).
@@ -44,7 +44,7 @@ create table if not exists public.fincalc_blog_posts (
   excerpt text not null default '',
   content text not null default '',
   category text not null default 'Personal Finance',
-  author text not null default 'FinanceCalculator Editorial Team',
+  author text not null default 'The GAG Calculator Editorial Team',
   image text not null default '',
   image_alt text not null default '',
   og_image text,

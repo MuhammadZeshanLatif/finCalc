@@ -1,6 +1,6 @@
 {
-  "name": "FinanceCalculator — Financial Calculators",
-  "short_name": "FinanceCalculator",
+  "name": "The GAG Calculator — Financial Calculators",
+  "short_name": "GAG Calculator",
   "description": "Free interest, loan, mortgage, EMI, VAT, tax, currency, BMI, and scientific calculators.",
   "start_url": "/",
   "scope": "/",

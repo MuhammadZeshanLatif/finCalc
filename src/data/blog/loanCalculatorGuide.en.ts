@@ -6,7 +6,7 @@ export const loanCalculatorGuideEn: BlogArticle = {
   articleSection: "Personal finance",
   slug: "loan-calculator-monthly-payment-guide",
   title: "Loan Calculator: How to Estimate Monthly Payments and Total Interest",
-  metaTitle: "Loan Calculator: Payment & Interest Guide | FinanceCalculator",
+  metaTitle: "Loan Calculator: Payment & Interest Guide | The GAG Calculator",
   metaDescription:
     "Use a loan calculator to estimate monthly payments, total interest, and payoff for personal or auto loans. Step-by-step formula, worked examples, and free tool.",
   keywords:
@@ -15,14 +15,14 @@ export const loanCalculatorGuideEn: BlogArticle = {
     "A loan calculator turns amount, rate, and term into a monthly payment and total interest — with the standard formula, a worked example, and our free online tool.",
   datePublished: "2026-06-12",
   dateModified: "2026-06-12",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 11,
   hero: {
     src: "/blog/loan-calculator-hero.svg",
     srcWebp: "/blog/loan-calculator-hero.webp",
     alt: "Loan calculator screen showing $20,000 loan inputs, monthly payment result, and principal versus interest donut chart.",
     caption: "A loan calculator shows monthly payment, total interest, and how principal and interest split over the term.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "loan calculator",
@@ -110,7 +110,7 @@ export const loanCalculatorGuideEn: BlogArticle = {
       srcWebp: "/blog/loan-payment-schedule.webp",
       alt: "Bar chart showing how each year's loan payment shifts from mostly interest to mostly principal over four years.",
       caption: "Early payments are interest-heavy; later payments retire principal faster.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -146,7 +146,7 @@ export const loanCalculatorGuideEn: BlogArticle = {
     },
     {
       t: "p",
-      text: "Open the loan page on FinanceCalculator, enter amount, annual rate, term in years, and optional first-payment date. Results update instantly in the browser — no account required. Review the donut chart for principal-versus-interest mix and scroll the schedule to see how each payment splits. Change one input at a time to learn whether a shorter term or a lower rate saves more for your situation.",
+      text: "Open the loan page on The GAG Calculator, enter amount, annual rate, term in years, and optional first-payment date. Results update instantly in the browser — no account required. Review the donut chart for principal-versus-interest mix and scroll the schedule to see how each payment splits. Change one input at a time to learn whether a shorter term or a lower rate saves more for your situation.",
     },
     {
       t: "link",

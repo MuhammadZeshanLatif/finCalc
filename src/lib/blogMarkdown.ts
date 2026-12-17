@@ -155,7 +155,7 @@ export function renderArticle(content = ""): { html: string; toc: TocEntry[]; fa
 // in public/blog-lib.php.
 export function unlinkDeadBlogLinks(html: string, isLiveSlug: (slug: string) => boolean): string {
   return html.replace(
-    /<a href="(?:https:\/\/financcalculators\.com)?\/blog\/([a-z0-9-]+)\/?(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g,
+    /<a href="(?:https:\/\/thegagcalculator\.com)?\/blog\/([a-z0-9-]+)\/?(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g,
     (link, slug: string, text: string) => (isLiveSlug(slug) ? link : text),
   );
 }

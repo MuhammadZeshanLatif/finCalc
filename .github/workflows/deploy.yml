@@ -38,14 +38,15 @@ jobs:
           PORT="${PORT:-22}"
           ssh-keyscan -p "$PORT" -H ${{ secrets.SSH_HOST }} >> ~/.ssh/known_hosts
 
-      # Incremental: new/changed upload, unchanged skip, removed files delete
+      # Keep server-managed files in the existing domain folder.
       - name: Deploy incrementally via SFTP
         env:
           DEPLOY_HOST: ${{ secrets.SSH_HOST }}
           DEPLOY_PORT: ${{ secrets.SSH_PORT }}
           DEPLOY_USER: theins20
-          DEPLOY_REMOTE_DIR: /home/theins20/financcalculators.com
+          DEPLOY_REMOTE_DIR: /home/theins20/thegagcalculator.com
           DEPLOY_LOCAL_DIR: dist
+          DEPLOY_PRUNE: "false"
           DEPLOY_KEY_PATH: ${{ github.workspace }}/.ssh-deploy-key
           DEPLOY_CONCURRENCY: "1"
           DEPLOY_RETRIES: "5"

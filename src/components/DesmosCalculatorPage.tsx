@@ -1204,7 +1204,7 @@ export default function DesmosCalculatorPage({
             Hardware, apps, and this page
           </h2>
           <p className="dg-article__p">
-            Exams usually require an approved physical device. At home, free apps and web tools are ideal for exploration. Below: how to use FinanceCalculator’s own graphing workspace.
+            Exams usually require an approved physical device. At home, free apps and web tools are ideal for exploration. Below: how to use The GAG Calculator’s own graphing workspace.
           </p>
           <p className="dg-article__p">
             Read the full guide on our blog:{" "}
@@ -1329,7 +1329,7 @@ export default function DesmosCalculatorPage({
             },
             {
               q: "Is this the same as Desmos?",
-              a: "Similar workflow (layers, zoom, table), but this is FinanceCalculator’s own tool—not affiliated with Desmos.",
+              a: "Similar workflow (layers, zoom, table), but this is The GAG Calculator’s own tool—not affiliated with Desmos.",
             },
           ].map((item, i) => (
             <details key={i} className="dg-faq">

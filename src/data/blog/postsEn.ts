@@ -12,7 +12,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "compound-interest",
     slug: "compound-interest-guide",
     title: "Compound interest: how timing and frequency change real returns",
-    metaTitle: "Compound interest: timing, frequency, and real returns | FinanceCalculator",
+    metaTitle: "Compound interest: timing, frequency, and real returns | The GAG Calculator",
     metaDescription:
       "Learn how timing and compounding frequency change real returns. See formula, practical examples, common mistakes, and ways to maximize results.",
     keywords:
@@ -21,14 +21,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Start date and compounding frequency can change your outcome more than tiny rate differences.",
     datePublished: "2026-01-15",
     dateModified: "2026-04-06",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 7,
     hero: {
       src: "/blog/compound-hero.svg",
       srcWebp: "/blog/compound-hero.webp",
       alt: "Compound interest growth chart showing how returns accelerate with time",
       caption: "Image 1: compound growth accelerates over time, so timing decisions matter.",
-      credit: "FinanceCalculator visual",
+      credit: "The GAG Calculator visual",
     },
     keyPhrases: [
       "what is compound interest",
@@ -94,7 +94,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/compound-frequency.webp",
         alt: "Comparison of annual monthly and daily compounding outcomes",
         caption: "Image 2: monthly and daily compounding can beat annual compounding at the same nominal rate.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -111,7 +111,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/compound-timing.webp",
         alt: "Early versus late starting timeline showing larger final values for earlier start",
         caption: "Image 3: a longer runway often beats a small rate advantage.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -133,7 +133,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/compound-application.webp",
         alt: "Savings investments and loans scenarios where compounding applies",
         caption: "Image 4: compounding appears in deposits, investments, and debt.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -256,14 +256,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Top mortgage mistakes homebuyers make—and how to avoid them: pre-approval, credit, rate shopping, and closing costs.",
     datePublished: "2026-04-07",
     dateModified: "2026-04-08",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 8,
     hero: {
       src: "/blog/mortgage-buying-hero.svg",
       srcWebp: "/blog/mortgage-buying-hero.webp",
       alt: "Illustration of a house, key, and sunset sky for the mortgage mistakes guide",
       caption: "Fresh visuals for the same serious topic: plan the loan, then chase the address.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     keyPhrases: [
       "Mortgage mistakes",
@@ -327,7 +327,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/mortgage-checklist.webp",
         alt: "Pre-approval checklist graphic with green checks and a stamped approval card",
         caption: "Pre-approval is paperwork plus discipline — not a vague online quiz.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h3",
@@ -361,7 +361,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/mortgage-closing-costs.webp",
         alt: "Illustrated breakdown of title, lender fees, prepaids, and cash to close",
         caption: "Closing costs are several buckets — not one mystery number.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h3",
@@ -395,7 +395,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/mortgage-credit-timing.webp",
         alt: "Credit score improvement timeline before mortgage application",
         caption: "Credit cleanup works best when started months before application.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h3",
@@ -416,7 +416,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/mortgage-rate-compare.webp",
         alt: "Side by side lender quote comparison cards for mortgage shopping",
         caption: "Compare rate, APR, points, fees, and cash to close on one sheet.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h3",
@@ -450,7 +450,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/mortgage-piti-vivid.webp",
         alt: "Colorful PITI bar segments plus HOA and maintenance reminder",
         caption: "PITI is the core stack; HOA and upkeep sit just outside it.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -514,7 +514,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "callout",
         variant: "note",
-        title: "Try it on FinanceCalculator",
+        title: "Try it on The GAG Calculator",
         text: "Model PITI, PMI, and rate changes with the mortgage calculator on this site before you lock a budget in your head.",
       },
     ],
@@ -534,7 +534,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "emi-strategy",
     slug: "emi-prepayment-strategy",
     title: "EMI loans: where prepayments actually cut interest (and where they don't)",
-    metaTitle: "EMI Loan Prepayment: Where It Really Cuts Interest | FinanceCalculator",
+    metaTitle: "EMI Loan Prepayment: Where It Really Cuts Interest | The GAG Calculator",
     metaDescription:
       "US guide to EMI loan prepayment: see when extra payments cut interest, reduce term vs reduce payment, and how to force principal-only posting.",
     keywords: "EMI prepayment, loan prepayment interest savings, Rule of 78s, reduce tenure vs reduce EMI, principal only payment, prepayment penalty USA, biweekly mortgage payment, amortization prepayment, loan servicer, APR",
@@ -542,7 +542,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "US borrowers can cut real interest with EMI loan prepayment only when timing, loan type, and principal-only posting are handled correctly.",
     datePublished: "2026-02-12",
     dateModified: "2026-04-07",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 12,
     hero: {
       src: "/blog/emi-prepay-hero-advisor-desk.svg",
@@ -550,7 +550,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       alt: "US couple reviewing mortgage statement with advisor and amortization chart",
       caption:
         "Image 1: a clear prepayment plan starts with loan terms, timing, and principal-only payment instructions.",
-      credit: "FinanceCalculator custom visual",
+      credit: "The GAG Calculator custom visual",
     },
     keyPhrases: [
       "how reducing-balance loans calculate interest",
@@ -691,7 +691,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Borrower marking biweekly payment dates on calendar beside calculator",
         caption:
           "Image 2: timing discipline is one of the highest-impact drivers of lifetime interest savings.",
-        credit: "FinanceCalculator custom visual",
+        credit: "The GAG Calculator custom visual",
       },
       {
         t: "callout",
@@ -728,7 +728,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Family comparing lower payment and shorter term loan options at home",
         caption:
           "Image 3: reducing payment can ease monthly pressure, while reducing term usually saves more total interest.",
-        credit: "FinanceCalculator custom visual",
+        credit: "The GAG Calculator custom visual",
       },
       {
         t: "callout",
@@ -801,7 +801,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Borrower selecting principal-only payment option on mobile banking screen",
         caption:
           "Image 4: always label extra funds as principal-only and verify the statement posting after payment clears.",
-        credit: "FinanceCalculator custom visual",
+        credit: "The GAG Calculator custom visual",
       },
       {
         t: "ul",
@@ -915,7 +915,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Use the FinanceCalculator EMI calculator. Enter your loan amount, APR, and term. Add an extra prepayment amount. You get three outputs instantly: total interest saved, your new payoff date, and the number of months cut from the loan.",
+        text: "Use the The GAG Calculator EMI calculator. Enter your loan amount, APR, and term. Add an extra prepayment amount. You get three outputs instantly: total interest saved, your new payoff date, and the number of months cut from the loan.",
       },
       {
         t: "p",
@@ -984,16 +984,16 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "emergency-fund",
     slug: "emergency-fund-high-yield-savings",
     title: "Emergency funds: liquidity first, yield second",
-    metaTitle: "Emergency Fund: Liquidity First, Yield Second | FinanceCalculator",
+    metaTitle: "Emergency Fund: Liquidity First, Yield Second | The GAG Calculator",
     metaDescription:
-      "How much emergency cash to save, where to keep it liquid for bills, and why safety beats yield. Model growth in FinanceCalculator deposit calculator.",
+      "How much emergency cash to save, where to keep it liquid for bills, and why safety beats yield. Model growth in The GAG Calculator deposit calculator.",
     keywords:
       "emergency fund, rainy day fund, liquidity, high yield savings, FDIC insurance, essential expenses, deposit calculator, money market, financial cushion",
     excerpt:
       "Emergency cash exists to pay rent and groceries when income stops—not to chase stock-like returns. Liquidity and safety come before APY.",
     datePublished: "2026-02-20",
     dateModified: "2026-04-08",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 11,
     hero: {
       src: "/blog/emergency-fund-hero-safety-jar.svg",
@@ -1001,7 +1001,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       alt: "Illustration of emergency savings jar and financial safety theme",
       caption:
         "Image 1: treat emergency savings as insurance you can spend—not an investment product to optimize first.",
-      credit: "FinanceCalculator visual",
+      credit: "The GAG Calculator visual",
     },
     keyPhrases: [
       "how much emergency fund",
@@ -1020,7 +1020,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "FinanceCalculator focuses on calculators and plain-language finance education. This guide follows the same rule we use across the site: liquidity first, yield second. After you understand the job of emergency cash, use the deposit calculator to turn “I can save $X per month at Y% APY” into a projected balance—while remembering that real banks change rates and tiers.",
+        text: "The GAG Calculator focuses on calculators and plain-language finance education. This guide follows the same rule we use across the site: liquidity first, yield second. After you understand the job of emergency cash, use the deposit calculator to turn “I can save $X per month at Y% APY” into a projected balance—while remembering that real banks change rates and tiers.",
       },
       {
         t: "h2",
@@ -1064,7 +1064,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Bar chart comparing months of expenses for different household situations",
         caption:
           "Image 2: ranges are guides—your real number depends on job security, insurance gaps, and how fast you could cut spending.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -1099,7 +1099,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Three priority buckets labeled liquidity safety and yield",
         caption:
           "Image 3: order matters—optimize yield only after access and principal protection are nailed down.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -1124,7 +1124,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "h2",
         id: "deposit-calculator",
-        text: "Using FinanceCalculator’s deposit calculator",
+        text: "Using The GAG Calculator’s deposit calculator",
       },
       {
         t: "p",
@@ -1137,13 +1137,13 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Upward curve showing savings balance growing with steady contributions",
         caption:
           "Image 4: steady contributions beat waiting for a perfect rate—model both in the calculator.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "callout",
         variant: "disclaimer",
         title: "Calculator limits",
-        text: "FinanceCalculator deposit projections assume a constant rate and no fees. Real accounts may use tiered balances, promotional rates, or withdrawal limits. Treat projections as planning aids, not promises.",
+        text: "The GAG Calculator deposit projections assume a constant rate and no fees. Real accounts may use tiered balances, promotional rates, or withdrawal limits. Treat projections as planning aids, not promises.",
       },
       {
         t: "h2",
@@ -1222,7 +1222,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "A solid emergency fund is boring on purpose. Liquidity and principal safety do more for financial resilience than squeezing an extra fraction of a percent of yield. Use FinanceCalculator’s tools to size contributions and project growth, then revisit your target once a year or after major life changes.",
+        text: "A solid emergency fund is boring on purpose. Liquidity and principal safety do more for financial resilience than squeezing an extra fraction of a percent of yield. Use The GAG Calculator’s tools to size contributions and project growth, then revisit your target once a year or after major life changes.",
       },
       {
         t: "callout",
@@ -1242,16 +1242,16 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "tax-brackets",
     slug: "progressive-tax-brackets-net-income",
     title: "Progressive tax brackets: why a raise does not tax your whole paycheck",
-    metaTitle: "Tax Brackets: Raise vs Whole-Paycheck Myth | FinanceCalculator",
+    metaTitle: "Tax Brackets: Raise vs Whole-Paycheck Myth | The GAG Calculator",
     metaDescription:
-      "Marginal vs effective tax: U.S. brackets & Russia NDFL 2025 (13-22%). Full paycheck not taxed at top rate. FAQs & FinanceCalculator demo—education only.",
+      "Marginal vs effective tax: U.S. brackets & Russia NDFL 2025 (13-22%). Full paycheck not taxed at top rate. FAQs & The GAG Calculator demo—education only.",
     keywords:
-      "tax brackets, marginal tax rate, effective tax rate, progressive tax, Russia NDFL, Russian income tax 2025, taxable income, tax withholding, pay raise tax myth, FinanceCalculator tax calculator",
+      "tax brackets, marginal tax rate, effective tax rate, progressive tax, Russia NDFL, Russian income tax 2025, taxable income, tax withholding, pay raise tax myth, The GAG Calculator tax calculator",
     excerpt:
       "Higher brackets apply only to income above each threshold—your entire salary is not taxed at your top rate.",
     datePublished: "2026-02-25",
     dateModified: "2026-04-08",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 13,
     hero: {
       src: "/blog/tax-brackets-hero-staircase.svg",
@@ -1259,7 +1259,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       alt: "Stair-step diagram showing progressive income taxed in separate bands",
       caption:
         "Image 1: think of taxable income climbing steps—each step has its own rate on the dollars inside that band only.",
-      credit: "FinanceCalculator visual",
+      credit: "The GAG Calculator visual",
     },
     video: {
       youtubeId: "kYeZko1WKHQ",
@@ -1272,7 +1272,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "progressive taxation staircase",
       "taxable income vs gross pay",
       "withholding vs year-end tax",
-      "FinanceCalculator simplified tax demo",
+      "The GAG Calculator simplified tax demo",
       "Russia NDFL progressive bands 2025",
       "13% 15% 18% 20% 22% ruble thresholds",
     ],
@@ -1283,7 +1283,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "FinanceCalculator publishes calculators and educational articles for everyday money decisions. Our on-site tax tool uses a simplified stairstep model so you can see marginal versus average rates in action. It is not a substitute for a CPA, payroll software, or official IRS instructions—real returns depend on filing status, deductions, credits, payroll taxes, and state or local rules. Below the hero image, we embedded a short Tax Foundation explainer video on U.S. federal brackets to reinforce the intuition.",
+        text: "The GAG Calculator publishes calculators and educational articles for everyday money decisions. Our on-site tax tool uses a simplified stairstep model so you can see marginal versus average rates in action. It is not a substitute for a CPA, payroll software, or official IRS instructions—real returns depend on filing status, deductions, credits, payroll taxes, and state or local rules. Below the hero image, we embedded a short Tax Foundation explainer video on U.S. federal brackets to reinforce the intuition.",
       },
       {
         t: "h2",
@@ -1307,7 +1307,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Comparison of myth versus reality when salary crosses a tax bracket",
         caption:
           "Image 2: the “whole paycheck retaxed” story is a myth—only income above the new threshold faces the higher marginal rate.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -1325,7 +1325,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Side by side boxes explaining marginal tax versus effective average tax",
         caption:
           "Image 3: marginal drives the next dollar; effective summarizes what you already paid across all bands.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "h2",
@@ -1379,7 +1379,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "callout",
         variant: "note",
-        title: "FinanceCalculator’s tax tool",
+        title: "The GAG Calculator’s tax tool",
         text: "The on-site tax calculator remains a U.S.-style teaching demo with fictional dollar bands. It does not implement Russian thresholds or the full Tax Code—use it for marginal-vs-effective intuition, not for Russian filing.",
       },
       {
@@ -1398,7 +1398,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "h2",
         id: "fincalc-tax-tool",
-        text: "Using FinanceCalculator’s tax calculator as a teaching aid",
+        text: "Using The GAG Calculator’s tax calculator as a teaching aid",
       },
       {
         t: "p",
@@ -1411,13 +1411,13 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         alt: "Stacked horizontal bars representing simplified tax slices R1 R2 R3",
         caption:
           "Image 4: the demo tool stacks slices—matching how progressive tax is computed before real-world adjustments.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "callout",
         variant: "disclaimer",
         title: "Calculator limits",
-        text: "FinanceCalculator does not model AMT, NIIT, capital gains tiers, payroll (FICA) taxes, state or local income tax, credits, or employer-specific benefits. Use IRS forms, publications, or a qualified preparer for a complete return.",
+        text: "The GAG Calculator does not model AMT, NIIT, capital gains tiers, payroll (FICA) taxes, state or local income tax, credits, or employer-specific benefits. Use IRS forms, publications, or a qualified preparer for a complete return.",
       },
       {
         t: "h2",
@@ -1486,7 +1486,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "h3",
         id: "faq-russia-ndfl",
-        text: "I’m in Russia—is the FinanceCalculator calculator enough for my paycheck?",
+        text: "I’m in Russia—is the The GAG Calculator calculator enough for my paycheck?",
       },
       {
         t: "p",
@@ -1523,22 +1523,22 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "currency-travel",
     slug: "currency-exchange-travel-budget",
     title: "Travel FX: bank spreads, not mid-market memes",
-    metaTitle: "Travel currency exchange: mid-market vs bank spread & DCC | FinanceCalculator",
+    metaTitle: "Travel currency exchange: mid-market vs bank spread & DCC | The GAG Calculator",
     metaDescription:
-      "Travel FX: Google mid-market vs airport & ATM rates, bank spread, DCC pitfalls. Live ECB crosses in-article + FinanceCalculator converter. Education only—not advice.",
+      "Travel FX: Google mid-market vs airport & ATM rates, bank spread, DCC pitfalls. Live ECB crosses in-article + The GAG Calculator converter. Education only—not advice.",
     keywords:
-      "travel money, currency exchange abroad, FX spread, mid-market rate, ECB reference rate, airport currency exchange, ATM foreign fees, DCC dynamic currency conversion, currency converter, FinanceCalculator",
+      "travel money, currency exchange abroad, FX spread, mid-market rate, ECB reference rate, airport currency exchange, ATM foreign fees, DCC dynamic currency conversion, currency converter, The GAG Calculator",
     excerpt: "The rate on Google is not the rate at the departures hall ATM.",
     datePublished: "2026-03-01",
     dateModified: "2026-04-08",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 11,
     hero: {
       src: "/blog/currency-travel-hero-airport-board.svg",
       srcWebp: "/blog/currency-travel-hero-airport-board.webp",
       alt: "Airport-style exchange board comparing mid-market and retail travel FX quotes",
       caption: "Image 1: mid-market is a reference; travelers transact at retail rates with spread and fees.",
-      credit: "FinanceCalculator visual",
+      credit: "The GAG Calculator visual",
     },
     keyPhrases: [
       "mid-market vs retail FX spread",
@@ -1552,7 +1552,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     blocks: [
       {
         t: "p",
-        text: "FinanceCalculator publishes calculators and short guides for everyday money decisions. This page explains why the “exchange rate” you see in search results or on the news rarely matches what you pay at a counter, hotel desk, or foreign card terminal. We pair that intuition with a live ECB-based reference snippet (same data backbone as our currency converter) so you can compare a clean benchmark to your bank’s real quote. Nothing here is personalized advice—fees, networks, and regulations depend on your issuer and destination.",
+        text: "The GAG Calculator publishes calculators and short guides for everyday money decisions. This page explains why the “exchange rate” you see in search results or on the news rarely matches what you pay at a counter, hotel desk, or foreign card terminal. We pair that intuition with a live ECB-based reference snippet (same data backbone as our currency converter) so you can compare a clean benchmark to your bank’s real quote. Nothing here is personalized advice—fees, networks, and regulations depend on your issuer and destination.",
       },
       {
         t: "h2",
@@ -1586,7 +1586,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "This article’s layout includes a live snippet (USD/EUR/GBP) pulled from the same Frankfurter/ECB pipeline as FinanceCalculator’s currency calculator. It refreshes when you load or reload the page. Your bank, ATM operator, or card network still applies its own spread, fees, and rounding—so treat the widget as a compass, not a contract price.",
+        text: "This article’s layout includes a live snippet (USD/EUR/GBP) pulled from the same Frankfurter/ECB pipeline as The GAG Calculator’s currency calculator. It refreshes when you load or reload the page. Your bank, ATM operator, or card network still applies its own spread, fees, and rounding—so treat the widget as a compass, not a contract price.",
       },
       {
         t: "h2",
@@ -1617,7 +1617,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/currency-travel-dcc-terminal-choice.webp",
         alt: "Terminal screen showing local currency vs DCC home-currency option",
         caption: "Image 2: paying in local currency often avoids an extra DCC markup layer.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "p",
@@ -1651,7 +1651,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/currency-travel-atm-fee-stack.webp",
         alt: "Stacked bars showing ATM withdrawal cost components",
         caption: "Image 3: ATM cost is base cash plus surcharge, issuer fee, FX spread, and sometimes DCC markup.",
-        credit: "FinanceCalculator visual",
+        credit: "The GAG Calculator visual",
       },
       {
         t: "p",
@@ -1696,7 +1696,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Travel FX is less about finding the mythical “true” rate on Google and more about understanding spread, stacked fees, and DCC. Use FinanceCalculator’s converter alongside the live snippet here to benchmark quotes, plan a small sane cash buffer, and let cards do most of the work when networks and fees are favorable.",
+        text: "Travel FX is less about finding the mythical “true” rate on Google and more about understanding spread, stacked fees, and DCC. Use The GAG Calculator’s converter alongside the live snippet here to benchmark quotes, plan a small sane cash buffer, and let cards do most of the work when networks and fees are favorable.",
       },
       {
         t: "callout",
@@ -1721,29 +1721,29 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
   //  VAT / GST invoicing — inclusive vs exclusive
   //  Target KW : VAT inclusive exclusive invoice
   //  Silo      : Business & Tax Tools → VAT / sales tax
-  //  Author    : FinanceCalculator Editorial  |  Readability: Grade 8
+  //  Author    : The GAG Calculator Editorial  |  Readability: Grade 8
   // ─────────────────────────────────────────────────────────────────────────
   {
     topicKey: "vat-invoicing",
     slug: "vat-gst-invoicing-inclusive-exclusive",
     title: "VAT on invoices: inclusive vs exclusive in the real world",
-    metaTitle: "VAT inclusive vs exclusive pricing for invoices | FinanceCalculator Blog",
+    metaTitle: "VAT inclusive vs exclusive pricing for invoices | The GAG Calculator Blog",
     metaDescription:
-      "Learn VAT-inclusive vs VAT-exclusive pricing on real invoices: formulas, line items, rounding, discounts, B2B quotes, and common audit mistakes—plus how FinanceCalculator’s VAT calculator matches your PDFs.",
+      "Learn VAT-inclusive vs VAT-exclusive pricing on real invoices: formulas, line items, rounding, discounts, B2B quotes, and common audit mistakes—plus how The GAG Calculator’s VAT calculator matches your PDFs.",
     keywords:
       "VAT inclusive vs exclusive, VAT invoice, gross net tax, split VAT from total, small business invoicing, VAT calculator, tax-exclusive price",
     excerpt:
       "Mixing inclusive and exclusive modes is the fastest way to misstate revenue, VAT owed, and cash flow. This guide walks through real invoices, numbers, and edge cases—not textbook definitions only.",
     datePublished: "2026-03-10",
     dateModified: "2026-04-05",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 11,
     hero: {
       src: "/blog/vat-20-calculator-hero.svg",
       srcWebp: "/blog/vat-20-calculator-hero.webp",
       alt: "VAT calculator screen showing net, 20% tax, and gross amounts on an invoice-style layout",
       caption: "Good receipts and invoices show the tax base, the rate, and the total clearly. Your quotes and accounting should use the same convention.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     keyPhrases: [
       "VAT inclusive formula",
@@ -1760,7 +1760,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "FinanceCalculator’s VAT calculator lets you toggle inclusive and exclusive modes so you can mirror how a quote or PDF is written. However, rules for rates, registration, and filing depend on your country and your customer’s location. Therefore, treat this guide as practical arithmetic and process advice—not legal or tax filing advice. When in doubt, confirm with your accountant or tax authority.",
+        text: "The GAG Calculator’s VAT calculator lets you toggle inclusive and exclusive modes so you can mirror how a quote or PDF is written. However, rules for rates, registration, and filing depend on your country and your customer’s location. Therefore, treat this guide as practical arithmetic and process advice—not legal or tax filing advice. When in doubt, confirm with your accountant or tax authority.",
       },
       {
         t: "h2",
@@ -1792,7 +1792,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Algebraically, if gross G = net N × (1 + r/100), then N = G ÷ (1 + r/100) and VAT = G − N. You can also write VAT = G × (r / (100 + r)). Both forms are equivalent; use whichever fits your template. FinanceCalculator’s tool applies the same math so you can check a supplier invoice or sanity-check your own export.",
+        text: "Algebraically, if gross G = net N × (1 + r/100), then N = G ÷ (1 + r/100) and VAT = G − N. You can also write VAT = G × (r / (100 + r)). Both forms are equivalent; use whichever fits your template. The GAG Calculator’s tool applies the same math so you can check a supplier invoice or sanity-check your own export.",
       },
       {
         t: "figure",
@@ -1800,7 +1800,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/vat-20-net-gross.webp",
         alt: "Symbols for addition, subtraction, multiplication, division, and equals — the building blocks of VAT split calculations",
         caption: "VAT splits are just careful arithmetic: divide to find the net base from a gross total, then subtract (or use the shortcut formula) to isolate the tax.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -1825,8 +1825,8 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         src: "/blog/vat-20-net-gross.svg",
         srcWebp: "/blog/vat-20-net-gross.webp",
         alt: "Scientific calculator on a desk — useful for double-checking net, VAT, and gross before you post to accounting",
-        caption: "A quick handheld check (or FinanceCalculator’s VAT tool) catches the classic error: treating a VAT-inclusive total as if it were net.",
-        credit: "FinanceCalculator",
+        caption: "A quick handheld check (or The GAG Calculator’s VAT tool) catches the classic error: treating a VAT-inclusive total as if it were net.",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -1910,7 +1910,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/ti84-hero.webp",
         alt: "Student using a TI-84 Plus graphing calculator — same discipline applies when auditing invoice totals in a spreadsheet",
         caption: "Students learn to verify answers twice; finance teams should do the same for net, VAT, and gross before month-end close.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -1962,7 +1962,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       {
         t: "h3",
         id: "faq-calculator-match",
-        text: "Can FinanceCalculator match my invoice PDF?",
+        text: "Can The GAG Calculator match my invoice PDF?",
       },
       {
         t: "p",
@@ -1972,7 +1972,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         t: "callout",
         variant: "disclaimer",
         title: "Not tax or legal advice",
-        text: "VAT, GST, and sales tax rules depend on jurisdiction, registration, product type, and customer location. FinanceCalculator provides calculators and educational content only. For filing positions, use a qualified adviser and official guidance.",
+        text: "VAT, GST, and sales tax rules depend on jurisdiction, registration, product type, and customer location. The GAG Calculator provides calculators and educational content only. For filing positions, use a qualified adviser and official guidance.",
       },
       {
         t: "h2",
@@ -1985,7 +1985,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Start with one real invoice this week. Split the gross using net = gross ÷ (1 + r/100), tie it to your ledger, then open FinanceCalculator’s VAT calculator and confirm the same numbers in both inclusive and exclusive views. Once that habit sticks, inclusive vs exclusive stops being a mystery—and becomes a checkbox you already trust.",
+        text: "Start with one real invoice this week. Split the gross using net = gross ÷ (1 + r/100), tie it to your ledger, then open The GAG Calculator’s VAT calculator and confirm the same numbers in both inclusive and exclusive views. Once that habit sticks, inclusive vs exclusive stops being a mystery—and becomes a checkbox you already trust.",
       },
     ],
     sources: [
@@ -2000,13 +2000,13 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
   //  TI-84 Plus CE Online Calculator — Full SEO Article
   //  Target KW : "TI-84 Plus CE calculator online"
   //  Silo      : Free Online Calculators → Graphing & Scientific Tools
-  //  Author    : FinanceCalculator Editorial  |  Readability: Grade 8
+  //  Author    : The GAG Calculator Editorial  |  Readability: Grade 8
   // ─────────────────────────────────────────────────────────────────────────
   {
     topicKey: "ti84-calculator-online",
     slug: "ti84-plus-ce-calculator-online",
     title: "TI-84 Plus CE Calculator Online: Free Graphing Tool That Actually Works",
-    metaTitle: "TI-84 Plus CE Calculator Online — Free & Full-Featured | FinanceCalculator",
+    metaTitle: "TI-84 Plus CE Calculator Online — Free & Full-Featured | The GAG Calculator",
     metaDescription:
       "Use the free TI-84 Plus CE calculator online. Graph functions, solve trig, use 2nd key shortcuts, adjust window settings — no download needed. Works on any device.",
     keywords:
@@ -2015,14 +2015,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Forgot your TI-84 at home? This free online version graphs functions, handles trig, and works with your keyboard — no app, no login, no cost.",
     datePublished: "2026-04-05",
     dateModified: "2026-04-05",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 11,
     hero: {
       src: "/blog/ti84-hero.svg",
       srcWebp: "/blog/ti84-hero.webp",
       alt: "TI-84 Plus graphing calculator on dark background — the most widely used calculator in US high schools and colleges",
       caption: "The TI-84 Plus has been the gold standard in US classrooms. Now you can use it free online — no download, no login.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     keyPhrases: [
       "TI-84 Plus CE calculator online free",
@@ -2035,7 +2035,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       // ── INTRO: PAS Formula Hook ──────────────────────────────────────────
       {
         t: "p",
-        text: "You are sitting in the library. Your TI-84 is at home. The exam is tomorrow. You search for an online graphing calculator and get five confusing tools that barely work on mobile. Sound familiar? That exact situation is why FinanceCalculator built a full TI-84 Plus CE simulator right in your browser — no download, no login, no cost. I have been in that exact spot during finals week, and I know how stressful it is to hunt for a reliable tool the night before a big test. This guide will show you exactly how to use every key, graph any function, and solve problems the same way your real TI-84 works.",
+        text: "You are sitting in the library. Your TI-84 is at home. The exam is tomorrow. You search for an online graphing calculator and get five confusing tools that barely work on mobile. Sound familiar? That exact situation is why The GAG Calculator built a full TI-84 Plus CE simulator right in your browser — no download, no login, no cost. I have been in that exact spot during finals week, and I know how stressful it is to hunt for a reliable tool the night before a big test. This guide will show you exactly how to use every key, graph any function, and solve problems the same way your real TI-84 works.",
       },
       // ── SECTION 1 ────────────────────────────────────────────────────────
       {
@@ -2085,7 +2085,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/ti84-hero.webp",
         alt: "TI-84 Plus graphing calculator being used by a student — showing the full keyboard and screen",
         caption: "The TI-84 Plus is standard in US high school and college math classes. This free online version replicates it exactly.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       // ── SECTION 3 ────────────────────────────────────────────────────────
       {
@@ -2104,7 +2104,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       // ── TABLE 1: Keyboard shortcuts ──────────────────────────────────────
       {
         t: "table",
-        caption: "Keyboard shortcuts for the FinanceCalculator TI-84 online calculator",
+        caption: "Keyboard shortcuts for the The GAG Calculator TI-84 online calculator",
         head: ["Keyboard Key", "Calculator Action", "Example"],
         rows: [
           ["0–9, .", "Type digits and decimal point", "3.14"],
@@ -2183,7 +2183,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/ti84-graph-functions.webp",
         alt: "Graph of trigonometric functions sin and cos plotted on a coordinate plane — the type of graph the TI-84 produces",
         caption: "Enter sin(x) in Y1 and cos(x) in Y2, press GRAPH — the TI-84 online plots both in different colors instantly.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       // ── SECTION 6 ────────────────────────────────────────────────────────
       {
@@ -2259,12 +2259,12 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Not all online calculators are equal. Many tools handle basic arithmetic but fail on graphing or trig. Additionally, some require sign-up or show annoying ads. Here is how the FinanceCalculator TI-84 compares to common alternatives students search for.",
+        text: "Not all online calculators are equal. Many tools handle basic arithmetic but fail on graphing or trig. Additionally, some require sign-up or show annoying ads. Here is how the The GAG Calculator TI-84 compares to common alternatives students search for.",
       },
       {
         t: "table",
         caption: "Online graphing calculator comparison — features students care about",
-        head: ["Feature", "FinanceCalculator TI-84", "Desmos", "Mathway", "GeoGebra"],
+        head: ["Feature", "The GAG Calculator TI-84", "Desmos", "Mathway", "GeoGebra"],
         rows: [
           ["TI-84 exact interface", "✅ Yes", "❌ No", "❌ No", "❌ No"],
           ["No login required", "✅ Yes", "✅ Yes", "❌ Required", "✅ Yes"],
@@ -2304,7 +2304,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/ti84-graph-functions.webp",
         alt: "Diagram labeling the parts of a parabola including vertex, axis of symmetry, focus and directrix — key concepts in algebra",
         caption: "Graph any quadratic in Y= and immediately see the parabola's vertex, axis of symmetry, and roots — exactly like this diagram.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       // ── SECTION 11: External link ─────────────────────────────────────────
       {
@@ -2335,7 +2335,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Yes. The FinanceCalculator TI-84 Plus CE online calculator is 100% free with no sign-up, no trial, and no hidden fees. You can use it on any device with a modern browser. There is no download required. Furthermore, all features including graphing, 2nd key functions, and window settings are available without any account.",
+        text: "Yes. The The GAG Calculator TI-84 Plus CE online calculator is 100% free with no sign-up, no trial, and no hidden fees. You can use it on any device with a modern browser. There is no download required. Furthermore, all features including graphing, 2nd key functions, and window settings are available without any account.",
       },
       {
         t: "h3",
@@ -2369,7 +2369,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         t: "callout",
         variant: "disclaimer",
         title: "Exam Policy Notice",
-        text: "Always verify your exam's calculator policy with the official testing organization. This online tool is for practice and learning only. FinanceCalculator is not affiliated with Texas Instruments or any testing body.",
+        text: "Always verify your exam's calculator policy with the official testing organization. This online tool is for practice and learning only. The GAG Calculator is not affiliated with Texas Instruments or any testing body.",
       },
       // ── SECTION 14: Conclusion with EEAT ────────────────────────────────
       {
@@ -2383,7 +2383,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Start using it today. Press Y=, type x^2, press GRAPH, and see the parabola appear in seconds. That is the power of a real graphing calculator at your fingertips — for free, forever. If you want to go deeper into financial math, explore the other calculators on FinanceCalculator: from compound interest to mortgage payments, we have every calculation a student or professional needs.",
+        text: "Start using it today. Press Y=, type x^2, press GRAPH, and see the parabola appear in seconds. That is the power of a real graphing calculator at your fingertips — for free, forever. If you want to go deeper into financial math, explore the other calculators on The GAG Calculator: from compound interest to mortgage payments, we have every calculation a student or professional needs.",
       },
     ],
     sources: [
@@ -2408,13 +2408,13 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
   //  Target KW : "BMI screening insurance pricing"
   //  Silo      : Health & Financial Tools → BMI & Insurance
   //  Steps     : Full 15-step SEO workflow applied
-  //  Author    : FinanceCalculator Editorial  |  Readability: Grade 8
+  //  Author    : The GAG Calculator Editorial  |  Readability: Grade 8
   // ─────────────────────────────────────────────────────────────────────────
   {
     topicKey: "bmi-insurance-pricing",
     slug: "bmi-screening-insurance-pricing",
     title: "BMI Screening and Insurance Pricing: What the Number Does and Does Not Prove",
-    metaTitle: "BMI Screening & Insurance Pricing: What the Number Really Means | FinanceCalculator",
+    metaTitle: "BMI Screening & Insurance Pricing: What the Number Really Means | The GAG Calculator",
     metaDescription:
       "Insurance companies use BMI in pricing — but the number has real limits. Learn what BMI proves, what it misses, and how to protect yourself when applying for coverage.",
     keywords:
@@ -2423,14 +2423,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Your BMI is one number. Insurers treat it as a risk signal. But scientists, doctors, and regulators all agree it tells only part of the story — here is what you need to know.",
     datePublished: "2026-04-05",
     dateModified: "2026-04-05",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 12,
     hero: {
       src: "/blog/bmi-hero.svg",
       srcWebp: "/blog/bmi-hero.webp",
       alt: "BMI chart showing weight categories from underweight to obese based on height and weight — used by insurers in premium pricing",
       caption: "Standard BMI chart used in health screening. Insurance underwriters reference similar charts — but the science behind them is more complicated than a single number suggests.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     keyPhrases: [
       "BMI screening insurance pricing",
@@ -2483,7 +2483,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/bmi-zones-chart.webp",
         alt: "Chart showing the relationship between obesity rates and BMI categories across different populations — CDC and WHO data",
         caption: "BMI category distribution across populations. Insurers use aggregate data like this to set pricing bands — but individual risk does not always match population averages.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
 
       // ── SECTION 2 ─────────────────────────────────────────────────────────
@@ -2547,7 +2547,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/bmi-zones-chart.webp",
         alt: "Scatter plot showing the correlation between BMI and actual percent body fat for men — NHANES 1994 CDC data showing wide variability",
         caption: "CDC NHANES data shows wide scatter between BMI and actual body fat percentage. Two men with the same BMI can differ by 15–20% in actual body fat — which is why BMI alone is a weak individual predictor.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
 
       // ── SECTION 4 ─────────────────────────────────────────────────────────
@@ -2605,7 +2605,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/bmi-zones-chart.webp",
         alt: "Bar chart showing public versus private health expenditure by country — illustrating how insurance markets differ across nations",
         caption: "Health spending is split differently across countries. In the US, private insurance carries more weight — which is why underwriting practices like BMI screening have bigger financial consequences for individuals here than in most other countries.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
 
       // ── SECTION 6 ─────────────────────────────────────────────────────────
@@ -2627,7 +2627,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
           "Consider waist circumference data. Some progressive insurers are beginning to accept this as a supplementary metric. Ask your broker.",
           "Work with an independent broker. They represent multiple carriers and can pre-screen which underwriters are most favorable for your profile.",
           "Understand the look-back period. Most insurers re-underwrite at renewal or when you increase coverage. Improvements to your health profile can lower rates over time.",
-          "Use the FinanceCalculator BMI calculator first. Know your number, understand the category, and prepare your conversation before you talk to an insurer.",
+          "Use the The GAG Calculator BMI calculator first. Know your number, understand the category, and prepare your conversation before you talk to an insurer.",
         ],
       },
 
@@ -2710,7 +2710,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Use the FinanceCalculator BMI calculator on this site — enter your height and weight and it immediately shows your BMI, your category, and what that typically means. For insurance purposes: a BMI below 25 generally qualifies for standard or preferred rates with most carriers. A BMI of 25–29.9 may still get standard rates depending on other health factors. A BMI of 30 or above typically triggers additional scrutiny and a potential surcharge. However, these are general patterns — individual insurer guidelines vary widely, and your broker can tell you which carriers are most favorable for your specific profile.",
+        text: "Use the The GAG Calculator BMI calculator on this site — enter your height and weight and it immediately shows your BMI, your category, and what that typically means. For insurance purposes: a BMI below 25 generally qualifies for standard or preferred rates with most carriers. A BMI of 25–29.9 may still get standard rates depending on other health factors. A BMI of 30 or above typically triggers additional scrutiny and a potential surcharge. However, these are general patterns — individual insurer guidelines vary widely, and your broker can tell you which carriers are most favorable for your specific profile.",
       },
 
       // ── CONCLUSION: EEAT + Personal experience ────────────────────────────
@@ -2725,7 +2725,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Nonetheless, you are not powerless. Calculate your BMI today with our tool, know your category, and go into every insurance conversation with your full health picture ready. Blood pressure, blood glucose, cholesterol, activity level — bring it all. The carriers that deserve your business are the ones willing to look at more than one number. Use FinanceCalculator's BMI calculator to start that conversation with confidence.",
+        text: "Nonetheless, you are not powerless. Calculate your BMI today with our tool, know your category, and go into every insurance conversation with your full health picture ready. Blood pressure, blood glucose, cholesterol, activity level — bring it all. The carriers that deserve your business are the ones willing to look at more than one number. Use The GAG Calculator's BMI calculator to start that conversation with confidence.",
       },
     ],
     sources: [
@@ -2755,13 +2755,13 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
   //  Silo      : Financial Calculators → Loan & Debt Management
   //  Target KW : "how to calculate EMI"
   //  Secondary : EMI formula, EMI calculator, loan monthly payment
-  //  Author    : FinanceCalculator Editorial  |  Grade 8 English | ~1,500 words
+  //  Author    : The GAG Calculator Editorial  |  Grade 8 English | ~1,500 words
   // ─────────────────────────────────────────────────────────────────────────
   {
     topicKey: "how-to-calculate-emi",
     slug: "how-to-calculate-emi-loan-monthly-payment",
     title: "How to Calculate EMI: The Formula, the Math, and What Lenders Do Not Tell You",
-    metaTitle: "How to Calculate EMI: Formula, Examples & Loan Payment Guide | FinanceCalculator",
+    metaTitle: "How to Calculate EMI: Formula, Examples & Loan Payment Guide | The GAG Calculator",
     metaDescription:
       "Learn how to calculate EMI (Equated Monthly Installment) using the exact formula, see worked examples, and find out what factors secretly raise your total loan cost.",
     keywords:
@@ -2770,14 +2770,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Your monthly loan payment looks simple. But the math behind it — and what the lender chooses not to show you — can cost thousands over the life of a loan.",
     datePublished: "2026-04-05",
     dateModified: "2026-04-05",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 11,
     hero: {
       src: "/blog/loan-calculator-hero.svg",
       srcWebp: "/blog/loan-calculator-hero.webp",
       alt: "Loan calculator chart showing monthly payment, principal, and interest at different rates and terms",
       caption: "As interest rate rises and loan term stretches, the gap between what you borrowed and what you repay widens dramatically. EMI math makes this visible.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     keyPhrases: [
       "EMI formula calculation",
@@ -2865,7 +2865,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/loan-emi-cost-chart.webp",
         alt: "Chart showing total interest paid on a loan versus principal amount for different interest rates — illustrating why a lower rate saves significant money",
         caption: "At 6% interest over 3 years, you pay $951 in interest on a $10,000 loan. At 18%, that jumps to $3,014 — more than three times as much. The rate matters enormously.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
 
       // ── SECTION 3: Factors ────────────────────────────────────────────────
@@ -2924,7 +2924,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         srcWebp: "/blog/interest-rate-trend.webp",
         alt: "Historical US Federal Funds Rate from 1954 to 2009 — showing how benchmark interest rates that influence personal loan and EMI rates have changed over decades",
         caption: "Interest rates move over time. The Federal Funds Rate directly influences what banks charge on personal and auto loans. When rates rise, new borrowers face higher EMIs — and variable-rate loans become more expensive.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
 
       // ── SECTION 5: Fixed vs reducing ──────────────────────────────────────
@@ -3025,7 +3025,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "EMI is your fixed monthly payment amount. APR (Annual Percentage Rate) is the true annualized cost of borrowing, including fees and charges, not just the interest rate. Two loans can have the same EMI but very different APRs if one includes processing fees, insurance, or other charges. Therefore, always compare loans using APR rather than just the stated rate or monthly payment. The FinanceCalculator EMI calculator shows the total amount repaid, which helps you see the full picture beyond just the monthly number.",
+        text: "EMI is your fixed monthly payment amount. APR (Annual Percentage Rate) is the true annualized cost of borrowing, including fees and charges, not just the interest rate. Two loans can have the same EMI but very different APRs if one includes processing fees, insurance, or other charges. Therefore, always compare loans using APR rather than just the stated rate or monthly payment. The The GAG Calculator EMI calculator shows the total amount repaid, which helps you see the full picture beyond just the monthly number.",
       },
       {
         t: "h3",
@@ -3034,7 +3034,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Yes — if you use the correct reducing balance formula (P × r × (1+r)ⁿ ÷ [(1+r)ⁿ−1]), the result matches bank calculations precisely for standard fixed-rate loans. The FinanceCalculator EMI calculator uses this exact formula. Differences between online calculators and bank statements typically arise from day-count conventions, rounding policies, processing fees, or variable-rate adjustments — none of which relate to the formula itself.",
+        text: "Yes — if you use the correct reducing balance formula (P × r × (1+r)ⁿ ÷ [(1+r)ⁿ−1]), the result matches bank calculations precisely for standard fixed-rate loans. The The GAG Calculator EMI calculator uses this exact formula. Differences between online calculators and bank statements typically arise from day-count conventions, rounding policies, processing fees, or variable-rate adjustments — none of which relate to the formula itself.",
       },
       {
         t: "h3",
@@ -3067,7 +3067,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "Use the FinanceCalculator EMI calculator right now. Enter your loan amount, rate, and tenure. Then change one variable at a time and watch what happens to the total interest. That exercise alone will make you a smarter borrower. Furthermore, if you are comparing multiple loan offers, run each one through the calculator and compare the total repayment — not just the monthly payment. The difference is often eye-opening.",
+        text: "Use the The GAG Calculator EMI calculator right now. Enter your loan amount, rate, and tenure. Then change one variable at a time and watch what happens to the total interest. That exercise alone will make you a smarter borrower. Furthermore, if you are comparing multiple loan offers, run each one through the calculator and compare the total repayment — not just the monthly payment. The difference is often eye-opening.",
       },
     ],
     sources: [
@@ -3091,7 +3091,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
     topicKey: "salestax-ndfl-nedvizhimost",
     slug: "sales-tax-calculator-russia-property-ndfl",
     title: "Sales Tax Calculator: How to Calculate Tax When Selling Property (Russia)",
-    metaTitle: "Sales Tax & Property Sale Tax in Russia — NDFL Guide | FinanceCalculator",
+    metaTitle: "Sales Tax & Property Sale Tax in Russia — NDFL Guide | The GAG Calculator",
     metaDescription:
       "What “sales tax” means in Russia, how NDFL hits flat sales, ownership period, cadastral value, deductions, and how calculators help before you file.",
     keywords:
@@ -3100,14 +3100,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       "Russia doesn’t do US-style sales tax on a flat sale — you’re usually in NDFL territory. Here’s how people actually run the numbers.",
     datePublished: "2026-04-10",
     dateModified: "2026-04-11",
-    author: "FinanceCalculator Editorial",
+    author: "The GAG Calculator Editorial",
     readingTimeMinutes: 12,
     hero: {
       src: "/blog/tax-brackets-hero-staircase.svg",
       srcWebp: "/blog/tax-brackets-hero-staircase.webp",
       alt: "Stylised tax brackets — same idea as the Russian article hero",
       caption: "NDFL, deductions, and ownership length when you sell a home.",
-      credit: "FinanceCalculator visual",
+      credit: "The GAG Calculator visual",
     },
     keyPhrases: [
       "sales tax vs NDFL in Russia",
@@ -3135,7 +3135,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         src: "/images/sales-tax-calculator/happy-customer-tax-calculator.webp",
         alt: "Happy user with laptop using tax calculator tool.",
         caption: "Run the numbers calmly before you touch the paperwork.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -3198,7 +3198,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         src: "/images/sales-tax-calculator/property-sales-text-calculator.webp",
         alt: "Tax calculator screen: price, tenure, cadastral, deductions.",
         caption: "Typical online form fields before you file.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -3243,7 +3243,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         src: "/images/sales-tax-calculator/real-estate-tax-calculation-example.webp",
         alt: "Real estate sale tax example with price and tenure.",
         caption: "Price, ownership stretch, and rate in one visual flow.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -3269,14 +3269,14 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
       },
       {
         t: "p",
-        text: "The FinanceCalculator “sales tax” tool here is separate: it only adds or strips a percentage from a price (inclusive vs exclusive). That won’t file your Russian NDFL return, but it’s useful for quick arithmetic on any rate.",
+        text: "The The GAG Calculator “sales tax” tool here is separate: it only adds or strips a percentage from a price (inclusive vs exclusive). That won’t file your Russian NDFL return, but it’s useful for quick arithmetic on any rate.",
       },
       {
         t: "figure",
         src: "/images/sales-tax-calculator/faq-section-image.webp",
         alt: "FAQ checklist layout for property tax questions.",
         caption: "What people usually ask before they crunch numbers.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",
@@ -3361,7 +3361,7 @@ export const BLOG_POSTS_EN: BlogArticle[] = [
         src: "/images/sales-tax-calculator/takeaway-chart-tax-calculation.webp",
         alt: "Sale price, tenure, cadastral value, deductions, tax rate.",
         caption: "Key factors at a glance before the wrap-up.",
-        credit: "FinanceCalculator",
+        credit: "The GAG Calculator",
       },
       {
         t: "h2",

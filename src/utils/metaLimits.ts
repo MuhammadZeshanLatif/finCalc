@@ -17,7 +17,7 @@ function truncateAtWord(s: string, max: number): string {
 }
 
 /** Trailing brand variants that slipped into hand-written titles ("| Finance Calculator Blog", "| FinCalc"…). */
-const BRAND_SUFFIX_RE = /\s*[|–—-]\s*(FinanceCalculator|Finance Calculator|FinCalc)(\s+Blog)?\s*$/i;
+const BRAND_SUFFIX_RE = /\s*[|–—-]\s*(The GAG Calculator|Finance Calculator|FinCalc)(\s+Blog)?\s*$/i;
 
 /**
  * One consistent brand suffix: strips any hand-written variant, then appends ` | {brand}`
@@ -42,7 +42,7 @@ export function normalizeMetaDescription(raw: string): string {
     if (d.length > META_DESC_MAX) d = truncateAtWord(d, META_DESC_MAX);
   }
   const pads = [
-    " Free FinanceCalculator guides and tools online.",
+    " Free calculator guides and tools online.",
     " Accurate, fast, and free.",
     " No sign-up required.",
   ];

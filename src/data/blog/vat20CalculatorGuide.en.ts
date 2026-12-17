@@ -6,7 +6,7 @@ export const vat20CalculatorGuideEn: BlogArticle = {
   articleSection: "Business & tax",
   slug: "vat-20-percent-calculator-guide",
   title: "VAT 20% Calculator: Net, Tax, and Gross Amounts Explained",
-  metaTitle: "VAT 20 Calculator: Net & Gross Amounts | FinanceCalculator",
+  metaTitle: "VAT 20 Calculator: Net & Gross Amounts | The GAG Calculator",
   metaDescription:
     "A VAT calculator for 20% tax: net, VAT, and gross for inclusive or exclusive prices. Invoice formulas, worked examples, and free online tool.",
   keywords:
@@ -15,14 +15,14 @@ export const vat20CalculatorGuideEn: BlogArticle = {
     "A VAT calculator splits 20% tax from net or gross prices — with inclusive vs exclusive formulas, invoice examples, and our free browser tool.",
   datePublished: "2026-06-15",
   dateModified: "2026-06-15",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 10,
   hero: {
     src: "/blog/vat-20-calculator-hero.svg",
     srcWebp: "/blog/vat-20-calculator-hero.webp",
     alt: "VAT calculator at 20 percent showing inclusive mode on 120.00 with net 100.00 and VAT 20.00 extracted.",
     caption: "At 20% VAT, gross 120.00 means net 100.00 and tax 20.00 — not a flat 20% off the gross.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "VAT calculator",
@@ -85,7 +85,7 @@ export const vat20CalculatorGuideEn: BlogArticle = {
       srcWebp: "/blog/vat-20-net-gross.webp",
       alt: "Side-by-side diagram of 20 percent VAT on 100 net exclusive versus 120 gross inclusive.",
       caption: "Exclusive builds gross up; inclusive splits gross down.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",

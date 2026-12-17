@@ -5,10 +5,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.financcalculators.com"
+          "value": "www.thegagcalculator.com"
         }
       ],
-      "destination": "https://financcalculators.com/:path*",
+      "destination": "https://thegagcalculator.com/:path*",
       "permanent": true
     }
   ],

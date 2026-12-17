@@ -747,7 +747,7 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
                 <section className="mt-4" aria-labelledby="fc-about-editorial-heading">
                   <h2 id="fc-about-editorial-heading" className="h4 text-primary">Who creates this content</h2>
                   <p className="text-body-secondary">
-                    Articles credited to FinanceCalculator Editorial are produced for this site. Our
+                    Articles credited to The GAG Calculator Editorial are produced for this site. Our
                     <a href={buildPathname(lang, "editorial-policy")}> Editorial Policy</a> explains how we check sources,
                     review calculations, and handle corrections. To ask about an article or report an error, use our
                     <a href={buildPathname(lang, "contact")}> Contact page</a>.
@@ -917,7 +917,7 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
             ))}
           </div>
           <p className="text-secondary mb-0 fc-footer-copy">
-            © 2026 FinanceCalculator. All rights reserved. Calculations are estimates and should not replace professional financial advice.
+            © 2026 The GAG Calculator. All rights reserved. Calculations are estimates and should not replace professional financial advice.
           </p>
           <p className="text-secondary small mb-0 mt-2 fc-footer-copy">
             This site is supported by advertising. Ads are served by third parties and do not influence our content.

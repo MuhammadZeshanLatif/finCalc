@@ -91,7 +91,7 @@ try {
   writeOut('blog-shell.html', buildPage({ head: '<!--FC_HEAD-->', body: shell.body }));
   // Keep the shared GTM tag on every page, including admin; omit optional ad and GA4 tags.
   const adminPage = buildPage({
-    head: '<title>Admin — FinanceCalculator</title>\n    <meta name="robots" content="noindex, nofollow" />',
+    head: '<title>Admin — The GAG Calculator</title>\n    <meta name="robots" content="noindex, nofollow" />',
     body: '',
   }).replace(/\s*<script[^>]*(?:scripts\.mediavine\.com|data-grow-initializer|googletagmanager\.com\/(?!gtm\.js\?id=GTM-TNFDVQS8))[^>]*>[\s\S]*?<\/script>/g, '')
     .replace(/\s*<script>window\.dataLayer[\s\S]*?<\/script>/g, '');

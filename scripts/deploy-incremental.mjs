@@ -3,7 +3,8 @@
  * Uses ONE connection by default — parallel SFTP often triggers ECONNRESET on jailshell.
  *
  * Env: DEPLOY_HOST, DEPLOY_USER, DEPLOY_REMOTE_DIR, DEPLOY_LOCAL_DIR, DEPLOY_KEY_PATH
- * Optional: DEPLOY_PORT (default 22), DEPLOY_CONCURRENCY (default 1), DEPLOY_RETRIES (default 5)
+ * Optional: DEPLOY_PORT (default 22), DEPLOY_CONCURRENCY (default 1),
+ * DEPLOY_RETRIES (default 5), DEPLOY_PRUNE (default true)
  */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
@@ -36,6 +37,7 @@ const localDir = path.resolve(root, process.env.DEPLOY_LOCAL_DIR.trim());
 const keyPath = path.resolve(process.env.DEPLOY_KEY_PATH.trim());
 const concurrency = Math.max(1, Math.min(2, Number(process.env.DEPLOY_CONCURRENCY || "1")));
 const maxRetries = Math.max(1, Number(process.env.DEPLOY_RETRIES || "5"));
+const prune = process.env.DEPLOY_PRUNE !== "false";
 
 if (!existsSync(localDir)) {
   console.error(`Local deploy dir not found: ${localDir}`);
@@ -247,7 +249,7 @@ try {
     await sleep(50);
   }
 
-  const remoteFiles = await session.run((sftp) => listRemoteFiles(sftp, remoteBase));
+  const remoteFiles = prune ? await session.run((sftp) => listRemoteFiles(sftp, remoteBase)) : [];
   let deleted = 0;
   for (const rel of remoteFiles) {
     if (!localSet.has(rel)) {

@@ -6,7 +6,7 @@ export const mortgagePaymentGuideEn: BlogArticle = {
   articleSection: "Personal finance",
   slug: "mortgage-payment-calculator-guide",
   title: "Mortgage Payment Calculator: How to Estimate Your Monthly PITI",
-  metaTitle: "Mortgage Payment Calculator: PITI Guide | FinanceCalculator",
+  metaTitle: "Mortgage Payment Calculator: PITI Guide | The GAG Calculator",
   metaDescription:
     "Use a mortgage payment calculator to estimate monthly PITI, total interest, and payoff before you buy. Step-by-step formula, worked examples, and free tool.",
   keywords:
@@ -15,14 +15,14 @@ export const mortgagePaymentGuideEn: BlogArticle = {
     "Learn how a mortgage payment calculator estimates principal, interest, taxes, and insurance — with the standard formula, a worked example, and our free online tool.",
   datePublished: "2026-06-11",
   dateModified: "2026-06-11",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 12,
   hero: {
     src: "/blog/mortgage-payment-hero.svg",
     srcWebp: "/blog/mortgage-payment-hero.webp",
     alt: "Illustration of a mortgage payment calculator screen showing monthly PITI breakdown next to a house icon.",
     caption: "A mortgage payment calculator combines principal, interest, taxes, and insurance into one monthly figure.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "mortgage payment calculator",
@@ -89,7 +89,7 @@ export const mortgagePaymentGuideEn: BlogArticle = {
       srcWebp: "/blog/mortgage-piti-vivid.webp",
       alt: "Diagram breaking down a monthly mortgage payment into principal, interest, taxes, and insurance slices.",
       caption: "PITI is the all-in monthly housing payment most affordability rules reference.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -154,7 +154,7 @@ export const mortgagePaymentGuideEn: BlogArticle = {
       srcWebp: "/blog/mortgage-amortization-chart.webp",
       alt: "Chart showing mortgage loan balance declining over a 30-year term, with slow early progress.",
       caption: "Balance drops slowly at first because early payments are interest-heavy.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",

@@ -71,7 +71,7 @@ export default function AdminPortal() {
   const [blogPosts, setBlogPosts] = useState<DbPost[]>([]);
 
   useEffect(() => {
-    document.title = "Admin — FinanceCalculator";
+    document.title = "Admin — The GAG Calculator";
     let robots = document.querySelector('meta[name="robots"]') as HTMLMetaElement | null;
     if (!robots) {
       robots = document.createElement("meta");
@@ -217,7 +217,7 @@ export default function AdminPortal() {
         <div className="fcadmin-login__glow fcadmin-login__glow--two" />
         <form className="fcadmin-login__card" onSubmit={login}>
           <div className="fcadmin-login__brand">
-            <span className="fcadmin-login__mark">FC</span>
+            <img className="fcadmin-login__mark" src="/logo.webp" alt="" width={54} height={54} />
             <span>
               FINANCE <strong>CALCULATOR</strong>
             </span>

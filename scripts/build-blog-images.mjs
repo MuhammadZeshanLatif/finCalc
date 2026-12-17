@@ -72,7 +72,7 @@ function frame(title, subtitle, inner, note) {
   ${subtitle ? `<text x="60" y="${72 + t.length * 40 + 2}" font-family="${FONT}" font-size="21" fill="${C.muted}">${esc(subtitle)}</text>` : ""}
   ${inner}
   ${note ? `<text x="60" y="${H - 26}" font-family="${FONT}" font-size="17" fill="${C.muted}">${esc(note)}</text>` : ""}
-  <text x="${W - 60}" y="${H - 26}" text-anchor="end" font-family="${FONT}" font-size="17" font-weight="600" fill="${C.blue}">financcalculators.com</text>
+  <text x="${W - 60}" y="${H - 26}" text-anchor="end" font-family="${FONT}" font-size="17" font-weight="600" fill="${C.blue}">thegagcalculator.com</text>
 </svg>`;
 }
 
@@ -121,7 +121,7 @@ function hero(spec) {
   ${lines.map((l, i) => `<text x="60" y="${top + 36 + size + i * lineH}" font-family="${FONT}" font-size="${size}" font-weight="800" fill="#fff">${esc(l)}</text>`).join("")}
   ${stat}
   <g transform="translate(900 250) scale(1.45)">${icon}</g>
-  <text x="${W - 60}" y="${H - 40}" text-anchor="end" font-family="${FONT}" font-size="20" font-weight="600" fill="#fff" opacity=".85">financcalculators.com</text>
+  <text x="${W - 60}" y="${H - 40}" text-anchor="end" font-family="${FONT}" font-size="20" font-weight="600" fill="#fff" opacity=".85">thegagcalculator.com</text>
 </svg>`;
 }
 

@@ -15,7 +15,7 @@ export const BLOG_CATEGORIES = [
   "Health & Lifestyle Math",
   "Personal Finance",
 ];
-export const DEFAULT_AUTHOR = "FinanceCalculator Editorial Team";
+export const DEFAULT_AUTHOR = "The GAG Calculator Editorial Team";
 /** Calculator pages a post can link its "Try the calculator" button to. */
 export const CALC_LINK_OPTIONS = [
   "", "basic", "interest", "deposit", "loan", "mortgage", "days", "vat", "emi", "bmi", "tax", "currency", "salestax", "ti84", "desmos",
@@ -51,6 +51,12 @@ export type DbPost = {
 
 type Row = Record<string, any>;
 
+function rebrandPostText(value: string): string {
+  return value
+    .replace(/(?<![\w.-])(?:www\.)?(?:financcalculators\.com|fin-calc(?:-eight-omega)?\.vercel\.app)(?![\w-]|\.[\w-])/gi, "thegagcalculator.com")
+    .replace(/\bFinanceCalculator\b/g, "The GAG Calculator");
+}
+
 // A published row with a future published_at is a scheduled post.
 export const postState = (post: Pick<DbPost, "status" | "publishedAt">): PostState =>
   post.status !== "published" ? "draft" : Date.parse(post.publishedAt) > Date.now() ? "scheduled" : "published";
@@ -85,22 +91,22 @@ export function fromBlogRow(row: Row): DbPost {
   return {
     id: row.id,
     slug: row.slug,
-    title: row.title,
-    excerpt: row.excerpt || "",
-    content: row.content || "",
+    title: rebrandPostText(row.title),
+    excerpt: rebrandPostText(row.excerpt || ""),
+    content: rebrandPostText(row.content || ""),
     category: row.category || BLOG_CATEGORIES[0],
-    author: row.author || DEFAULT_AUTHOR,
-    image: row.image || "",
-    imageAlt: row.image_alt || "",
-    ogImage: row.og_image || "",
-    seoTitle: row.seo_title || "",
-    seoDescription: row.seo_description || "",
-    socialDescription: row.social_description || "",
+    author: rebrandPostText(row.author || DEFAULT_AUTHOR),
+    image: rebrandPostText(row.image || ""),
+    imageAlt: rebrandPostText(row.image_alt || ""),
+    ogImage: rebrandPostText(row.og_image || ""),
+    seoTitle: rebrandPostText(row.seo_title || ""),
+    seoDescription: rebrandPostText(row.seo_description || ""),
+    socialDescription: rebrandPostText(row.social_description || ""),
     primaryKeyword: row.primary_keyword || "",
     secondaryKeywords: row.secondary_keywords || [],
     tags: row.tags || [],
     calcLink: row.calc_link || "",
-    canonicalUrl: row.canonical_url || "",
+    canonicalUrl: rebrandPostText(row.canonical_url || ""),
     featured: Boolean(row.featured),
     status: row.status,
     publishedAt: row.published_at || "",

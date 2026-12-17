@@ -6,7 +6,7 @@ export const ndfl2026CalculatorGuideEn: BlogArticle = {
   articleSection: "Taxes",
   slug: "ndfl-2026-income-tax-calculator-guide",
   title: "NDFL 2026 Calculator: Russia Progressive Income Tax on Salary",
-  metaTitle: "NDFL 2026: Income Tax Calculator Guide | FinanceCalculator",
+  metaTitle: "NDFL 2026: Income Tax Calculator Guide | The GAG Calculator",
   metaDescription:
     "NDFL 2026 calculator guide for Russia salary tax: 13–22% progressive brackets, ruble examples, marginal vs effective rate, and our free online tool.",
   keywords:
@@ -15,14 +15,14 @@ export const ndfl2026CalculatorGuideEn: BlogArticle = {
     "NDFL 2026 uses five progressive brackets on salary income. Learn the 13–22% scale, worked ruble examples, and how to estimate tax with our calculator.",
   datePublished: "2026-06-14",
   dateModified: "2026-06-14",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 12,
   hero: {
     src: "/blog/ndfl-2026-hero.svg",
     srcWebp: "/blog/ndfl-2026-hero.webp",
     alt: "NDFL 2026 calculator screen showing 4.5 million ruble income, bracket breakdown, and 627,000 ruble total tax.",
     caption: "NDFL 2026 applies higher rates only to the portion of annual income inside each bracket.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "NDFL 2026",
@@ -68,7 +68,7 @@ export const ndfl2026CalculatorGuideEn: BlogArticle = {
       srcWebp: "/blog/ndfl-2026-brackets.webp",
       alt: "Table chart of NDFL 2026 progressive tax brackets from 13% to 22% with ruble thresholds.",
       caption: "Higher brackets tax slices of income, not the whole annual base at the top rate.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "callout",
@@ -121,7 +121,7 @@ export const ndfl2026CalculatorGuideEn: BlogArticle = {
     {
       t: "h2",
       id: "use-calculator",
-      text: "Using FinanceCalculator’s income tax tool",
+      text: "Using The GAG Calculator’s income tax tool",
     },
     {
       t: "p",

@@ -6,7 +6,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
   articleSection: "Mathematics",
   slug: "what-is-graphing-calculator",
   title: "What Is a Graphing Calculator? A Complete Guide",
-  metaTitle: "What Is a Graphing Calculator? Full Guide + Free Online Tool | FinanceCalculator",
+  metaTitle: "What Is a Graphing Calculator? Full Guide + Free Online Tool | The GAG Calculator",
   metaDescription:
     "Learn what a graphing calculator does, how TI, Casio, and HP models compare, exam rules, apps vs hardware, and step-by-step graphing in your browser — free online tool.",
   keywords:
@@ -15,7 +15,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
     "Plot functions, solve systems, and prep for exams: a practical guide to graphing calculators — hardware, software, and a free tool in your browser.",
   datePublished: "2026-04-12",
   dateModified: "2026-04-13",
-  author: "FinanceCalculator Editorial",
+  author: "The GAG Calculator Editorial",
   readingTimeMinutes: 16,
   video: {
     youtubeId: "S1rBcDM-r50",
@@ -26,7 +26,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
     alt: "Table showing exam compatibility of graphing calculators (TI-84 Plus, Casio fx-9750GII, HP Prime, TI-Nspire CX) for SAT, ACT, and AP.",
     caption:
       "Exam compatibility at a glance for popular models — always confirm the latest official calculator policy for your test.",
-    credit: "FinanceCalculator",
+    credit: "The GAG Calculator",
   },
   keyPhrases: [
     "what is a graphing calculator",
@@ -87,7 +87,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
       src: "/images/what-is-graphing-calculator/graphing_calculator_features_infographic.webp",
       alt: "Infographic showing the main features of a graphing calculator: Graphing, Statistics, Algebra/Calculus, and Programming.",
       caption: "Feature map: graphing, statistics, algebra/calculus support, and programming.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -110,7 +110,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
       src: "/images/what-is-graphing-calculator/graphing_calculator_comparison_infographic.webp",
       alt: "Comparison of popular graphing calculators (TI-84 Plus, Casio fx-9750GII, HP Prime, TI-Nspire CX) with their features, price range, and exam compatibility.",
       caption: "Side-by-side look at models, price bands, and typical exam acceptance.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -126,7 +126,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
       src: "/images/what-is-graphing-calculator/graphing_calculator_exam_compatibility.webp",
       alt: "Table showing exam compatibility of graphing calculators (TI-84 Plus, Casio fx-9750GII, HP Prime, TI-Nspire CX) for SAT, ACT, and AP.",
       caption: "Exam compatibility reference for major US-style tests.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -135,7 +135,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
     },
     {
       t: "p",
-      text: "Approved handhelds are still required for many standardized tests. They work offline and match what proctors allow. Browser tools such as Desmos, GeoGebra, or FinanceCalculator’s own graphing workspace are excellent for practice, exploration, and homework when no install is desired. Use the same interface style you will see on test day when possible — for example, our TI-84 Plus CE simulator mirrors classroom layout, while the multi-layer graphing tool behaves like modern Desmos-style apps.",
+      text: "Approved handhelds are still required for many standardized tests. They work offline and match what proctors allow. Browser tools such as Desmos, GeoGebra, or The GAG Calculator’s own graphing workspace are excellent for practice, exploration, and homework when no install is desired. Use the same interface style you will see on test day when possible — for example, our TI-84 Plus CE simulator mirrors classroom layout, while the multi-layer graphing tool behaves like modern Desmos-style apps.",
     },
     {
       t: "h2",
@@ -165,7 +165,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
       src: "/images/what-is-graphing-calculator/graphing_calculator_use_case_flowchart.webp",
       alt: "Flowchart showing use cases for a graphing calculator: Graphing equations, solving equations, and statistical analysis.",
       caption: "Typical workflows: graph, solve, and analyze data.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -194,7 +194,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
       src: "/images/what-is-graphing-calculator/graphing_calculator_benefits.webp",
       alt: "Visual representation of the benefits of using a graphing calculator: Time-saving, Accuracy, and Improved Understanding.",
       caption: "Time saved, fewer plot errors, and stronger intuition for functions.",
-      credit: "FinanceCalculator",
+      credit: "The GAG Calculator",
     },
     {
       t: "h2",
@@ -248,11 +248,11 @@ export const graphingCalculatorGuideEn: BlogArticle = {
     {
       t: "h2",
       id: "try-fincalc-tool",
-      text: "Try FinanceCalculator’s free graphing tool",
+      text: "Try The GAG Calculator’s free graphing tool",
     },
     {
       t: "p",
-      text: "On FinanceCalculator, open the Graphing Calculator page: add multiple f(x) layers, data tables, zoom and pan, a numeric table tab, and fullscreen for focus. It runs in your browser with no sign-up. For TI-84 keypad practice, use our TI-84 Plus CE simulator separately.",
+      text: "On The GAG Calculator, open the Graphing Calculator page: add multiple f(x) layers, data tables, zoom and pan, a numeric table tab, and fullscreen for focus. It runs in your browser with no sign-up. For TI-84 keypad practice, use our TI-84 Plus CE simulator separately.",
     },
     {
       t: "h2",
@@ -307,7 +307,7 @@ export const graphingCalculatorGuideEn: BlogArticle = {
     {
       t: "h3",
       id: "faq-online-free",
-      text: "Is FinanceCalculator’s graphing calculator free?",
+      text: "Is The GAG Calculator’s graphing calculator free?",
     },
     {
       t: "p",

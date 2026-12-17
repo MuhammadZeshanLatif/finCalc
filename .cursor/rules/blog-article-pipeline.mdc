@@ -35,14 +35,14 @@ When the user says **`blog#N`**, **`Start#N`**, or **`shuru kro`** for article N
 
 ## Meta & slug rules (strict)
 
-- **metaTitle**: 51–59 characters. Main KW **required**. Must end with ` | FinanceCalculator` (pipe + brand).
+- **metaTitle**: 51–59 characters. Main KW **required**. Must end with ` | The GAG Calculator` (pipe + brand).
 - **metaDescription**: 151–159 characters. Main KW **required**.
 - **slug**: descriptive, hyphenated, locale-specific; paired via `topicKey`.
 - **KW density**: ~0.8% for main KW in body paragraphs (count `text:` blocks only; vary with synonyms elsewhere).
 
 ## Content structure (every article)
 
-- `topicKey`, `articleSection`, `datePublished`, `dateModified`, `readingTimeMinutes`, `author: "FinanceCalculator Editorial"`
+- `topicKey`, `articleSection`, `datePublished`, `dateModified`, `readingTimeMinutes`, `author: "The GAG Calculator Editorial"`
 - `keyPhrases` → sidebar tag pills (already wired)
 - Blocks: intro `p`, multiple `h2`, `h3` FAQ ids `faq-*` + answer `p` (accordion + FAQPage schema)
 - **1–2 internal links** via `{ t: "link", internal: true }` — calculator page + related blog
@@ -58,7 +58,7 @@ When the user says **`blog#N`**, **`Start#N`**, or **`shuru kro`** for article N
 | **SEO** | Keyword cluster in H2s, internal links, sitemap, canonical via existing `seo.ts` |
 | **AEO** | 40–60 word direct answers in FAQ; How-To steps; "People also ask" style h3 |
 | **GEO** | Factual tables, entity-rich numbers, E-E-A-T author, cited sources, clear headings |
-| **AIO** | Consistent brand "FinanceCalculator", factual tone, structured blocks (no raw HTML) |
+| **AIO** | Consistent brand "The GAG Calculator", factual tone, structured blocks (no raw HTML) |
 | **SXO** | Strong calc CTA, scannable TOC, excerpt matches intent, no fluff above answer |
 
 ## Schema (automatic via App)

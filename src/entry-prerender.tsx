@@ -117,7 +117,7 @@ export function renderLlmsTxt(): string {
   const ps = tr.pageSeo as Record<string, { title: string; desc: string }>;
   const calcIds = [...Object.keys(tr.calculators), "ti84", "desmos"];
   const lines = [
-    "# FinanceCalculator",
+    "# The GAG Calculator",
     "",
     "> Free browser-based financial calculators (mortgage, loan, EMI, compound interest, deposit, VAT, sales tax, income tax, currency, BMI, date difference, scientific and graphing calculators) plus long-form personal-finance guides. No sign-up; calculations run locally in the browser.",
     "",

@@ -1,7 +1,7 @@
 import type { LegalDocument } from "./types";
 
-const SITE = "https://financcalculators.com";
-const EMAIL = "contact@financcalculators.com";
+const SITE = "https://thegagcalculator.com";
+const EMAIL = "contact@thegagcalculator.com";
 
 export const termsOfUse: Record<"en", LegalDocument> = {
   en: {
@@ -9,13 +9,13 @@ export const termsOfUse: Record<"en", LegalDocument> = {
     lastUpdated: "October 26, 2026",
     lastUpdatedIso: "2026-10-26",
     intro:
-      "These Terms govern your use of FinanceCalculator at financcalculators.com (the “Website”). By using the Website you agree to these Terms and to our [Privacy Policy](/privacy). If you do not agree, please do not use the Website.",
+      "These Terms govern your use of The GAG Calculator at thegagcalculator.com (the “Website”). By using the Website you agree to these Terms and to our [Privacy Policy](/privacy). If you do not agree, please do not use the Website.",
     sections: [
       {
         id: "service",
         title: "About the service",
         paragraphs: [
-          "FinanceCalculator provides free online financial, math and everyday calculators, together with educational articles and guides. No account is required.",
+          "The GAG Calculator provides free online financial, math and everyday calculators, together with educational articles and guides. No account is required.",
           "The Website is supported by advertising. Ads are served by third-party partners such as Mediavine and Google, which may personalize ads based on your browsing activity as described in our [Privacy Policy](/privacy).",
         ],
       },
@@ -38,7 +38,7 @@ export const termsOfUse: Record<"en", LegalDocument> = {
             "scrape or copy the Website with automated tools in a way that harms performance;",
             "upload or transmit malware or spam, including through the contact form;",
             "generate fraudulent ad impressions or clicks, or interfere with advertising or security measures;",
-            "misrepresent an affiliation with FinanceCalculator.",
+            "misrepresent an affiliation with The GAG Calculator.",
           ],
         ],
       },
@@ -46,7 +46,7 @@ export const termsOfUse: Record<"en", LegalDocument> = {
         id: "intellectual-property",
         title: "Intellectual property",
         paragraphs: [
-          "The FinanceCalculator name, logo, site design, original articles, images and calculator interfaces are protected by copyright and other laws. You may share links and quote short excerpts with attribution and a link back; republishing whole articles requires our written permission.",
+          "The The GAG Calculator name, logo, site design, original articles, images and calculator interfaces are protected by copyright and other laws. You may share links and quote short excerpts with attribution and a link back; republishing whole articles requires our written permission.",
           "Third-party trademarks mentioned on the Website (for example TI-84 or Desmos) belong to their owners. Our tools are independent implementations and are not endorsed by those companies.",
         ],
       },
@@ -69,7 +69,7 @@ export const termsOfUse: Record<"en", LegalDocument> = {
         id: "liability",
         title: "Limitation of liability",
         paragraphs: [
-          "To the fullest extent permitted by law, FinanceCalculator and its operators are not liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of profits, savings or data, arising from your use of the Website or reliance on calculator outputs or articles.",
+          "To the fullest extent permitted by law, The GAG Calculator and its operators are not liable for any indirect, incidental, special, consequential or punitive damages, or for any loss of profits, savings or data, arising from your use of the Website or reliance on calculator outputs or articles.",
           "Our total liability for any claim relating to the Website is limited to the amount you paid us to use it, which is zero for free users. Some jurisdictions do not allow certain limitations; in those cases our liability is limited to the maximum extent permitted by law.",
         ],
       },
@@ -77,7 +77,7 @@ export const termsOfUse: Record<"en", LegalDocument> = {
         id: "indemnity",
         title: "Indemnification",
         paragraphs: [
-          "You agree to indemnify and hold harmless FinanceCalculator from claims arising out of your misuse of the Website or violation of these Terms.",
+          "You agree to indemnify and hold harmless The GAG Calculator from claims arising out of your misuse of the Website or violation of these Terms.",
         ],
       },
       {

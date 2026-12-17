@@ -66,9 +66,9 @@ export default function AdminWorkspace({ activeSection, onSectionChange, email, 
     <div className={`aw-layout${collapsed ? " aw-collapsed" : ""}${mobileOpen ? " aw-mobile-open" : ""}`}>
       {mobileOpen && <button type="button" className="aw-backdrop" tabIndex={-1} aria-label="Close navigation" onClick={() => setMobileOpen(false)} />}
       <aside id="admin-navigation" className="aw-sidebar" aria-label="Admin navigation">
-        <a className="aw-brand" href="/" aria-label="FinanceCalculator home">
-          <span className="aw-brand-mark">FC</span>
-          <span className="aw-nav-label"><strong>FinanceCalculator</strong><small>ADMIN WORKSPACE</small></span>
+        <a className="aw-brand" href="/" aria-label="The GAG Calculator home">
+          <img className="aw-brand-mark" src="/logo.webp" alt="" width={38} height={38} />
+          <span className="aw-nav-label"><strong>The GAG Calculator</strong><small>ADMIN WORKSPACE</small></span>
         </a>
         <button type="button" className="aw-mobile-close aw-icon-button" onClick={() => setMobileOpen(false)} aria-label="Close menu"><Icon d={ICONS.close} /></button>
         <nav className="aw-navigation" aria-label="Workspace sections">

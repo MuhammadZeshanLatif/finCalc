@@ -1,6 +1,6 @@
 import type { LegalDocument } from "./types";
 
-const EMAIL = "contact@financcalculators.com";
+const EMAIL = "contact@thegagcalculator.com";
 
 export const editorialPolicy: Record<"en", LegalDocument> = {
   en: {
@@ -8,7 +8,7 @@ export const editorialPolicy: Record<"en", LegalDocument> = {
     lastUpdated: "October 26, 2026",
     lastUpdatedIso: "2026-10-26",
     intro:
-      "Money decisions deserve accurate, plainly written information. This page explains how FinanceCalculator plans, writes, checks, updates and corrects its calculators and articles, and how we keep advertising separate from editorial content.",
+      "Money decisions deserve accurate, plainly written information. This page explains how The GAG Calculator plans, writes, checks, updates and corrects its calculators and articles, and how we keep advertising separate from editorial content.",
     sections: [
       {
         id: "mission",
@@ -51,7 +51,7 @@ export const editorialPolicy: Record<"en", LegalDocument> = {
         id: "independence",
         title: "Advertising and editorial independence",
         paragraphs: [
-          "FinanceCalculator is funded by display advertising served by third-party networks. Advertisers do not choose topics, review articles or influence calculator results, and ads are visually separated from editorial content.",
+          "The GAG Calculator is funded by display advertising served by third-party networks. Advertisers do not choose topics, review articles or influence calculator results, and ads are visually separated from editorial content.",
           "We do not accept payment for favorable coverage. Any sponsored content or affiliate link would be clearly labeled.",
         ],
       },
