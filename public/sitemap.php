@@ -9,6 +9,9 @@ header('Cache-Control: public, max-age=600');
 
 $static = file_get_contents(__DIR__ . '/sitemap-static.xml');
 $rows = fc_fetch_posts(['select' => 'slug,updated_at,published_at', 'order' => 'published_at.desc', 'limit' => 1000]);
+if (function_exists('gag_wordpress_post_rows') && is_array($rows)) {
+  $static = preg_replace('~  <url>\s*<loc>[^<]+/blog/[^<]+</loc>[\s\S]*?</url>\R?~', '', $static);
+}
 if (!$rows) exit($static);
 
 $c = fc_config();

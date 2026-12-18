@@ -47,6 +47,7 @@ export type DbPost = {
   publishedAt: string;
   createdAt: string;
   updatedAt: string;
+  originalGuide?: boolean;
 };
 
 type Row = Record<string, any>;
@@ -112,6 +113,7 @@ export function fromBlogRow(row: Row): DbPost {
     publishedAt: row.published_at || "",
     createdAt: row.created_at || "",
     updatedAt: row.updated_at || "",
+    originalGuide: row.original_guide === true,
   };
 }
 
@@ -145,7 +147,21 @@ export function toBlogRow(post: DbPost): Row {
 // ------------------------------------------------------------
 // PUBLIC — live posts only (published and due)
 // ------------------------------------------------------------
+function wordpressPostsUrl(): URL | null {
+  const endpoint = document.querySelector<HTMLMetaElement>('meta[name="gag-wordpress-posts"]')?.content;
+  return endpoint ? new URL(endpoint, window.location.origin) : null;
+}
+
+async function readWordPressPosts(url: URL): Promise<DbPost[]> {
+  const response = await fetch(url, { headers: { Accept: "application/json" } });
+  if (!response.ok) throw new Error(`Unable to load WordPress posts (${response.status})`);
+  const rows: Row[] = await response.json();
+  return rows.map(fromBlogRow);
+}
+
 export async function fetchLivePosts(): Promise<DbPost[]> {
+  const wordpress = wordpressPostsUrl();
+  if (wordpress) return readWordPressPosts(wordpress);
   if (!isSupabaseConfigured()) return [];
   try {
     const { data, error } = await getSupabase()
@@ -163,6 +179,11 @@ export async function fetchLivePosts(): Promise<DbPost[]> {
 }
 
 export async function fetchLivePostBySlug(slug: string): Promise<DbPost | null> {
+  const wordpress = wordpressPostsUrl();
+  if (wordpress) {
+    wordpress.searchParams.set("slug", slug);
+    return (await readWordPressPosts(wordpress))[0] ?? null;
+  }
   if (!isSupabaseConfigured()) return null;
   try {
     const { data, error } = await getSupabase()

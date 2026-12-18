@@ -59,7 +59,8 @@ let fcRouteSeed: AppRoute | null = null;
 function seedRoute(initial?: AppRoute): AppRoute {
   if (initial) return initial;
   if (fcRouteSeed) return fcRouteSeed;
-  let { lang, page, blogSlug } = parsePathname(window.location.pathname);
+  const wordpressPath = document.querySelector<HTMLMetaElement>('meta[name="gag-wordpress-route"]')?.content;
+  let { lang, page, blogSlug } = parsePathname(wordpressPath || window.location.pathname);
   const hash = window.location.hash.replace(/^#/, "");
   if (hash) {
     page = normalizePage(hash);
@@ -105,8 +106,9 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
   const [contactSubmitted, setContactSubmitted] = useState<boolean>(false);
   const [contactSending, setContactSending] = useState<boolean>(false);
   const [contactError, setContactError] = useState<string>("");
-  // Posts published from /admin (Supabase). Built-in guides come from src/data/blog.
-  const [liveDbPosts, setLiveDbPosts] = useState<DbPost[]>([]);
+  const wordpressMode = typeof document !== "undefined" && Boolean(document.querySelector('meta[name="gag-wordpress-posts"]'));
+  const [publishedPosts, setPublishedPosts] = useState<DbPost[] | null>(null);
+  const liveDbPosts = publishedPosts ?? [];
   const [dbPost, setDbPost] = useState<{ slug: string; post: DbPost | null } | null>(null);
   const postsPerPage = 6;
 
@@ -148,12 +150,12 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
   useEffect(() => {
     if (dbShell) return;
     // Only the blog index and article pages list database posts; fetch once, after first paint.
-    if (currentPage !== "blog" || liveDbPosts.length) return;
-    blogApi().then(m => m.fetchLivePosts()).then(setLiveDbPosts, () => {});
-  }, [dbShell, currentPage]); // eslint-disable-line react-hooks/exhaustive-deps
+    if (currentPage !== "blog" || publishedPosts !== null) return;
+    blogApi().then(m => m.fetchLivePosts()).then(setPublishedPosts, () => {});
+  }, [dbShell, currentPage, publishedPosts]);
 
   const staticPost = blogSlug ? getPostBySlug(lang, blogSlug) : undefined;
-  const wantsDbPost = currentPage === "blog" && Boolean(blogSlug) && !staticPost && !dbShell;
+  const wantsDbPost = currentPage === "blog" && Boolean(blogSlug) && (wordpressMode || !staticPost) && !dbShell;
 
   useEffect(() => {
     if (!wantsDbPost || !blogSlug) return;
@@ -211,6 +213,16 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
 
   const staticBlogPosts = getBlogPosts(lang);
   const currentBlogPosts = useMemo<BlogCard[]>(() => {
+    if (wordpressMode && publishedPosts !== null) {
+      return publishedPosts.map(post => ({
+        slug: post.slug,
+        title: post.title,
+        excerpt: post.excerpt,
+        datePublished: post.publishedAt.slice(0, 10),
+        image: post.image || SITE_PREVIEW_IMAGE_PATH,
+        calcLink: post.calcLink,
+      }));
+    }
     const staticSlugs = new Set(staticBlogPosts.map(p => p.slug));
     const cards: BlogCard[] = staticBlogPosts.map(p => ({
       slug: p.slug,
@@ -232,8 +244,8 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
       });
     }
     return cards.sort((a, b) => (b.datePublished > a.datePublished ? 1 : b.datePublished < a.datePublished ? -1 : 0));
-  }, [staticBlogPosts, liveDbPosts]);
-  const activeBlogPost = staticPost;
+  }, [staticBlogPosts, liveDbPosts, publishedPosts, wordpressMode]);
+  const activeBlogPost = !wordpressMode || activeDbPost?.originalGuide ? staticPost : undefined;
   const indexOfLastPost = blogPage * postsPerPage;
   const indexOfFirstPost = indexOfLastPost - postsPerPage;
   const paginatedPosts = currentBlogPosts.slice(indexOfFirstPost, indexOfLastPost);

@@ -165,4 +165,4 @@ $html = strtr($shell, [
 ]);
 
 header('Cache-Control: public, max-age=300');
-echo $html;
+echo function_exists('gag_wordpress_page') ? gag_wordpress_page($html, '/blog/' . $slug) : $html;

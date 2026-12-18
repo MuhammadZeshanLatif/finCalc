@@ -14,6 +14,7 @@ function esc($s) { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITU
 
 // Live posts only: published and due. Returns null when Supabase cannot be reached.
 function fc_fetch_posts(array $query) {
+  if (function_exists('gag_wordpress_post_rows')) return gag_wordpress_post_rows($query);
   $c = fc_config();
   if ($c['anonKey'] === '' || strpos($c['anonKey'], '%%') === 0) return null;
   $query = array_merge(['select' => '*', 'status' => 'eq.published', 'published_at' => 'lte.' . gmdate('Y-m-d\TH:i:s\Z')], $query);

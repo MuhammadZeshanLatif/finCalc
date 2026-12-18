@@ -180,3 +180,31 @@ All 150 articles are saved as **drafts**. Publish slowly (for example 3–5 a we
 - **SERP (Bing, US, region unverified, Nov 28, 2026):** Zillow, Finder, mortgagecalculator.org, calculator.net, TheStreet, Chase and calculator sites. Chase still assumes 6%; the gap we fill is current-rate tables across six down-payment levels, FHA vs conventional, income needed and PMI end dates.
 - **Overlap check:** distinct from `how-much-house-can-i-afford` (budget → price), `how-much-house-on-100k-salary` (salary → price), `how-interest-rate-affects-mortgage-payment` (rate sensitivity in general) and the live `mortgage-payment-calculator-guide` (how payments work). This page answers a fixed price → payment question and links to those for depth.
 - **Facts used:** Freddie Mac PMMS 30-yr 7.21%, 15-yr 6.54% (week of Nov 25, 2026); NAR median existing-home price $416,700 (Oct 2026, released Nov 12, 2026); FHA 3.5% / 1.75% UFMIP / 0.55% MIP and PMI ranges from `_facts-2026.md` and the FHA draft. Property tax 1% and insurance $1,800/yr are labeled assumptions. Re-check the rate before publishing.
+
+## Addition, November 29, 2026: articles 152–168
+
+Seventeen follow-up topics drafted in one batch, all saved as `content/blog-drafts/*.md` with images built in `content/blog-drafts/images/<slug>/`. No live keyword-volume tool was connected, so priority is a judgment from intent and calculator fit. Each was checked for slug collision against the 151 planned topics, the 17 built-in guides and the drafts already in `postsEn.ts`.
+
+| # | Slug | Primary keyword | Intent | Cluster | Calculator | Priority |
+|---|---|---|---|---|---|---|
+| 152 | mortgage-on-a-300k-house | mortgage on a 300k house | Info / decision (price-specific payment) | Mortgages | mortgage | A |
+| 153 | mortgage-on-a-500k-house | mortgage on a 500k house | Info / decision (price-specific payment) | Mortgages | mortgage | A |
+| 154 | how-to-calculate-a-car-payment | how to calculate a car payment | How-to | Loans & Debt | loan | A |
+| 155 | how-to-calculate-interest-rate | how to calculate interest rate | How-to | Loans & Debt | loan | A |
+| 156 | how-long-to-pay-off-a-loan | how long to pay off a loan | How-to | Loans & Debt | loan | B |
+| 157 | how-to-calculate-a-tip | how to calculate a tip | How-to (math) | Calculators & Math | basic | B |
+| 158 | how-to-calculate-a-discount | how to calculate a discount | How-to (math) | Calculators & Math | basic | B |
+| 159 | how-to-split-a-bill | how to split a bill | How-to (math) | Calculators & Math | basic | B |
+| 160 | how-to-calculate-mpg-fuel-economy | how to calculate mpg | How-to | Calculators & Math | basic | B |
+| 161 | compound-interest-vs-simple-interest | compound interest vs simple interest | Comparison | Savings & Interest | interest | A |
+| 162 | how-much-rent-can-i-afford-on-60k | how much rent can i afford on 60k | Info | Budgeting | basic | A |
+| 163 | how-much-house-can-i-afford-on-150k | how much house can i afford on 150k | Info | Mortgages | mortgage | A |
+| 164 | how-to-save-for-college | how to save for college | How-to | Savings & Interest | interest | B |
+| 165 | how-to-budget-on-a-single-income | how to budget on a single income | How-to | Budgeting | basic | B |
+| 166 | how-to-calculate-an-average | how to calculate an average | How-to (math) | Calculators & Math | basic | B |
+| 167 | how-to-convert-fractions-decimals-percentages | fractions decimals percentages conversion | How-to (math) | Calculators & Math | basic | B |
+| 168 | how-to-calculate-a-ratio | how to calculate a ratio | How-to (math) | Calculators & Math | basic | B |
+
+- **Notes:** #152–153 reuse the `mortgage-on-a-400k-house` template with fresh numbers at $300,000 and $500,000 (both were called out as natural follow-ups in the #151 note). #154–156 are the loan "how-to" set that pairs with the existing `how-much-car-can-i-afford` / `how-to-calculate-interest-on-a-loan` / `how-long-to-pay-off-credit-card` pages. #161 gives the simple-vs-compound comparison that the built-in `compound-interest-guide` deliberately does not. #162–163 are salary-specific follow-ups to `how-much-rent-can-i-afford` and `how-much-house-on-100k-salary`.
+- **Facts used:** Freddie Mac PMMS 30-yr 7.21%, 15-yr 6.54% (week of Nov 25, 2026); FHA 3.5% / 1.75% UFMIP / 0.55% MIP and conventional PMI bands from `_facts-2026.md`; 2026 IRS business mileage 72.5¢; UK VAT registration threshold £90,000; CPI and savings figures from `_facts-2026.md`. Property tax (1%) and insurance ($1,800/yr) are labeled assumptions. Re-check rates and yearly limits before publishing.
+- **Status:** all 168 total drafts are `.md` files with matching `.images.json`; images built under `content/blog-drafts/images/<slug>/`. Not pushed to the CMS (Supabase host unresolved on Nov 28–29, 2026); push as **drafts** only once the project is restored.

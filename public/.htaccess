@@ -13,12 +13,16 @@ ErrorDocument 404 /404.html
 # ads.txt URL shown in your Mediavine/Journey dashboard, and delete public/ads.txt:
 # RewriteRule ^ads\.txt$ https://adstxt.mediavine.com/sites/YOUR-SITE-SLUG/ads.txt [R=301,L]
 
+# Route the sitemap through WordPress after the switch.
+RewriteCond %{DOCUMENT_ROOT}/.wordpress-live -f
+RewriteRule ^sitemap\.xml$ wordpress/index.php [L]
+
 # ── Sitemap = static pages + live posts from the admin blog (sitemap.php) ──
 RewriteRule ^sitemap\.xml$ sitemap.php [L]
 
 # Internal templates / settings for the PHP blog renderer are not public pages
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
-RewriteRule ^(blog-shell\.html|blog-config\.php|blog-lib\.php|sitemap-static\.xml)$ - [R=404,L]
+RewriteRule ^(blog-shell\.html|blog-config\.php|blog-lib\.php|sitemap-static\.xml|\.wordpress-live)$ - [R=404,L]
 
 # ── Verification & crawler files: always real files ──
 RewriteRule ^(ads\.txt|app-ads\.txt|robots\.txt|sitemap\.xsl|llms\.txt|llm\.txt|manifest\.webmanifest|google[a-z0-9]+\.html)$ - [L]
@@ -31,10 +35,23 @@ RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L,NE]
 
+# Keep the WordPress installation separate from the existing public build.
+RewriteRule ^wordpress(?:/|$) - [L]
+RewriteCond %{DOCUMENT_ROOT}/.wordpress-live -f
+RewriteRule ^wp-admin(?:/(.*))?$ /wordpress/wp-admin/$1 [R=302,L,NE]
+RewriteCond %{DOCUMENT_ROOT}/.wordpress-live -f
+RewriteRule ^admin(?:/.*)?$ /wordpress/wp-admin/ [R=302,L,NE]
+
 # Legacy URL cleanup (avoid soft-404/noindex crawl waste)
 RewriteRule ^loanearly/?$ /loan [R=301,L]
 RewriteRule ^autoloan/?$ /loan [R=301,L]
 RewriteRule ^home/?$ / [R=301,L]
+
+# WordPress takes over public page requests only after the staged site is verified.
+# Existing physical assets and verification files continue to be served by Apache.
+RewriteCond %{DOCUMENT_ROOT}/.wordpress-live -f
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ wordpress/index.php [L]
 
 # Direct requests for /foo/index.html or /index.html → clean URL
 RewriteCond %{THE_REQUEST} \s/+(.*?)/?index\.html[\s?] [NC]

@@ -2,7 +2,7 @@
  * Build-time entry for scripts/prerender.js (loaded through Vite SSR, never shipped to the browser).
  * Renders each route's real markup and <head> so crawlers that skip JavaScript see full content.
  */
-import { renderToString } from "react-dom/server";
+import { renderToStaticMarkup, renderToString } from "react-dom/server";
 import App, { routeFromPathname } from "./App";
 import { getSiteUrl } from "./config/site";
 import { getBlogPosts } from "./data/blog";
@@ -10,6 +10,9 @@ import { translations } from "./data/translations";
 import { resolvePageSeo } from "./utils/pageSeo";
 import { buildPathname, ROUTE_PAGES } from "./utils/routes";
 import { buildSeoHead, renderSeoHeadHtml } from "./utils/seo";
+import { BlogBlockRenderer } from "./components/blog/BlogBlockRenderer";
+import { fromBlogRow } from "./lib/blogPosts";
+import { renderArticle } from "./lib/blogMarkdown";
 
 export type PrerenderRoute = {
   /** URL path, e.g. `/`, `/loan`, `/blog/compound-interest-guide`. */
@@ -108,6 +111,40 @@ export async function renderDbBlogShell(): Promise<{ body: string }> {
 
 export function siteUrl(): string {
   return getSiteUrl();
+}
+
+export function exportWordPressGuides() {
+  return getBlogPosts("en").map(post => ({
+    slug: post.slug,
+    title: post.title,
+    excerpt: post.excerpt,
+    author: post.author,
+    calcLink: post.calcLink,
+    guide: true,
+    status: "published",
+    publishedAt: `${post.datePublished}T00:00:00Z`,
+    category: post.articleSection || "Personal Finance",
+    image: post.hero.srcWebp || post.hero.src,
+    imageAlt: post.hero.alt,
+    seoTitle: post.metaTitle,
+    seoDescription: post.metaDescription,
+    content: renderToStaticMarkup(
+      <>
+        <BlogBlockRenderer blocks={post.blocks} />
+        {post.sources.length > 0 && (
+          <section>
+            <h2>Sources</h2>
+            <ul>{post.sources.map(source => <li key={source.url}><a href={source.url}>{source.title}</a></li>)}</ul>
+          </section>
+        )}
+      </>,
+    ),
+  }));
+}
+
+export function exportWordPressPost(row: Parameters<typeof fromBlogRow>[0]) {
+  const post = fromBlogRow(row);
+  return { ...post, content: renderArticle(post.content).html };
 }
 
 /** llms.txt generated from live route + blog data so it never drifts from the site. */
