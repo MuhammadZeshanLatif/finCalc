@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { SITE_LOGO_URL } from "../../config/site";
 import "./AdminWorkspace.css";
 
 const Icon = ({ d }: { d: string[] }) => (
@@ -67,7 +68,7 @@ export default function AdminWorkspace({ activeSection, onSectionChange, email, 
       {mobileOpen && <button type="button" className="aw-backdrop" tabIndex={-1} aria-label="Close navigation" onClick={() => setMobileOpen(false)} />}
       <aside id="admin-navigation" className="aw-sidebar" aria-label="Admin navigation">
         <a className="aw-brand" href="/" aria-label="The GAG Calculator home">
-          <img className="aw-brand-mark" src="/logo.webp" alt="" width={38} height={38} />
+          <img className="aw-brand-mark" src={SITE_LOGO_URL} alt="" width={38} height={38} />
           <span className="aw-nav-label"><strong>The GAG Calculator</strong><small>ADMIN WORKSPACE</small></span>
         </a>
         <button type="button" className="aw-mobile-close aw-icon-button" onClick={() => setMobileOpen(false)} aria-label="Close menu"><Icon d={ICONS.close} /></button>

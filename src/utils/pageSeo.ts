@@ -1,4 +1,4 @@
-import { getSiteUrl } from "../config/site";
+import { getSiteUrl, SITE_PREVIEW_IMAGE_PATH } from "../config/site";
 import { renderArticle, stripHtmlMarker } from "../lib/blogMarkdown";
 import type { DbPost } from "../lib/blogPosts";
 import { approxWordCount, getPostBySlug } from "../data/blog";
@@ -98,7 +98,7 @@ export function resolveDbPostSeo(lang: AppLang, post: DbPost): PageSeoOptions {
       datePublished: day(post.publishedAt),
       dateModified: day(Date.parse(post.updatedAt) > Date.parse(post.publishedAt) ? post.updatedAt : post.publishedAt),
       authorName: post.author,
-      imageUrl: toAbsAsset(post.ogImage || post.image || "/og-image.webp"),
+      imageUrl: toAbsAsset(post.ogImage || post.image || SITE_PREVIEW_IMAGE_PATH),
       imageAlt: post.imageAlt || post.title,
       articleImageGallery: images,
       blogListLabel: tr.blog,

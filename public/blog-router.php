@@ -44,7 +44,7 @@ $title = mb_strlen($branded) <= 65 ? $branded : $core;
 $description = !empty($p['seo_description']) ? $p['seo_description'] : $p['excerpt'];
 if (mb_strlen($description) > 160) $description = rtrim(mb_substr($description, 0, 157)) . '…';
 $social = !empty($p['social_description']) ? $p['social_description'] : $description;
-$image = absolute_url(!empty($p['og_image']) ? $p['og_image'] : (!empty($p['image']) ? $p['image'] : '/og-image.webp'));
+$image = absolute_url(!empty($p['og_image']) ? $p['og_image'] : (!empty($p['image']) ? $p['image'] : '/og-image.webp?v=2'));
 $imageAlt = !empty($p['image_alt']) ? $p['image_alt'] : $p['title'];
 $keywords = implode(', ', array_filter(array_merge([$p['primary_keyword'] ?? ''], $p['secondary_keywords'] ?? [], $p['tags'] ?? [])));
 $author = !empty($p['author']) ? $p['author'] : 'The GAG Calculator Editorial Team';
@@ -62,7 +62,7 @@ $org = [
   '@id' => $c['origin'] . '/#org',
   'name' => $c['siteName'],
   'url' => $c['origin'] . '/',
-  'logo' => ['@type' => 'ImageObject', 'url' => $c['origin'] . '/apple-touch-icon.png', 'width' => 180, 'height' => 180],
+  'logo' => ['@type' => 'ImageObject', 'url' => $c['origin'] . '/apple-touch-icon.png?v=2', 'width' => 180, 'height' => 180],
 ];
 $graph = [
   ['@type' => 'WebSite', '@id' => $c['origin'] . '/#website', 'url' => $c['origin'] . '/', 'name' => $c['siteName'], 'inLanguage' => 'en-US', 'publisher' => ['@id' => $c['origin'] . '/#org']],

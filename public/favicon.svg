@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#123346"/>
-  <rect x="135" y="103" width="242" height="306" rx="44" fill="#20495a" stroke="#ebfaf7" stroke-width="16"/>
-  <rect x="161" y="132" width="190" height="93" rx="22" fill="#102e3d"/>
-  <path d="m190 197 40-31 35 19 52-29" fill="none" stroke="#72e0c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="13"/>
-  <g fill="#ebfaf7">
-    <rect x="171" y="257" width="43" height="43" rx="12"/>
-    <rect x="234" y="257" width="43" height="43" rx="12"/>
-    <rect x="171" y="320" width="43" height="43" rx="12"/>
-    <rect x="234" y="320" width="43" height="43" rx="12"/>
-  </g>
-  <rect x="297" y="257" width="43" height="106" rx="12" fill="#72e0c2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#558BE0"/>
+      <stop offset=".62" stop-color="#2B5CA8"/>
+      <stop offset="1" stop-color="#163971"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#D0E4FF" stroke-opacity=".60"/>
+  <path d="M43.8 21.2A16 16 0 1 0 43.9 42" fill="none" stroke="#FFF" stroke-width="5.8" stroke-linecap="round"/>
+  <path d="M35 32.5h12m-12 8h10" fill="none" stroke="#FFD079" stroke-width="4.4" stroke-linecap="round"/>
 </svg>

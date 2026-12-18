@@ -1,16 +1,16 @@
 export const SITE_NAME = "The GAG Calculator";
 
 /** Site logo (navbar, hero, structured data). */
-export const SITE_LOGO_URL = "/logo.webp";
+export const SITE_LOGO_URL = "/logo.webp?v=2";
 
 /** Default Open Graph / Twitter / link preview image (absolute path on origin). */
-export const SITE_PREVIEW_IMAGE_PATH = "/og-image.webp";
+export const SITE_PREVIEW_IMAGE_PATH = "/og-image.webp?v=2";
 
 /**
  * Organization logo for JSON-LD (Google recommends ≥112×112; matches site favicon artwork).
  * Raster PNG generated from `logo.webp`.
  */
-export const SITE_ORG_LOGO_PATH = "/apple-touch-icon.png";
+export const SITE_ORG_LOGO_PATH = "/apple-touch-icon.png?v=2";
 
 /** Official brand profiles (shown in UI + JSON-LD sameAs). */
 export const OFFICIAL_SOCIAL_X = "https://x.com/fincalculat";

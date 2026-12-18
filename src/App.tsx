@@ -40,6 +40,7 @@ import {
   OFFICIAL_SOCIAL_X,
   OFFICIAL_SOCIAL_YOUTUBE,
   SITE_LOGO_URL,
+  SITE_PREVIEW_IMAGE_PATH,
 } from "./config/site";
 import { buildPathname, normalizePage, parsePathname, type AppLang } from "./utils/routes";
 import { resolveDbPostSeo, resolvePageSeo } from "./utils/pageSeo";
@@ -226,7 +227,7 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
         title: p.title,
         excerpt: p.excerpt,
         datePublished: (p.publishedAt || "").slice(0, 10),
-        image: p.image || "/og-image.webp",
+        image: p.image || SITE_PREVIEW_IMAGE_PATH,
         calcLink: p.calcLink,
       });
     }
@@ -272,7 +273,7 @@ export default function App({ initialRoute, dbShell = false }: { initialRoute?: 
             onClick={e => { e.preventDefault(); navigateTo("home"); }}
           >
             <span className="fc-brand-icon">
-              <img src={SITE_LOGO_URL} alt="" width={38} height={38} decoding="async" />
+              <img src={SITE_LOGO_URL} alt="" width={42} height={42} decoding="async" />
             </span>
             <div>
               <span className="fw-bold text-white fc-navbar-brand-title">

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { SITE_LOGO_URL } from "../../config/site";
 import {
   adminAddContact,
   adminDeleteContact,
@@ -217,7 +218,7 @@ export default function AdminPortal() {
         <div className="fcadmin-login__glow fcadmin-login__glow--two" />
         <form className="fcadmin-login__card" onSubmit={login}>
           <div className="fcadmin-login__brand">
-            <img className="fcadmin-login__mark" src="/logo.webp" alt="" width={54} height={54} />
+            <img className="fcadmin-login__mark" src={SITE_LOGO_URL} alt="" width={54} height={54} />
             <span>
               FINANCE <strong>CALCULATOR</strong>
             </span>
