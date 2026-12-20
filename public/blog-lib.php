@@ -86,8 +86,11 @@ function render_body($content) {
   if (strpos(ltrim($content), FC_HTML_MARKER) === 0) {
     $html = preg_replace('~<script\b[\s\S]*?</script>~i', '', str_replace(FC_HTML_MARKER, '', $content));
     $toc = [];
-    preg_match_all('~<h2[^>]*?(?:id="([^"]+)")?[^>]*>([\s\S]*?)</h2>~i', $html, $hs, PREG_SET_ORDER);
-    foreach ($hs as $h) $toc[] = ['id' => $h[1] !== '' ? $h[1] : heading_id($h[2]), 'label' => trim(strip_tags($h[2]))];
+    preg_match_all('~<h2\b([^>]*)>([\s\S]*?)</h2>~i', $html, $hs, PREG_SET_ORDER);
+    foreach ($hs as $h) {
+      preg_match('~\s+id\s*=\s*(["\'])(.*?)\1~i', $h[1], $anchor);
+      $toc[] = ['id' => isset($anchor[2]) ? html_entity_decode($anchor[2], ENT_QUOTES, 'UTF-8') : heading_id($h[2]), 'label' => trim(strip_tags($h[2]))];
+    }
     return ['html' => $html, 'toc' => $toc, 'faqs' => []];
   }
   $source = preg_replace('/^(#{2,3}\s+[^\n]+)\n(?!\n)/m', "$1\n\n", str_replace("\r\n", "\n", $content));

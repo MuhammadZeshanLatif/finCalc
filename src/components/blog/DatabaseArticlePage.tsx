@@ -42,7 +42,7 @@ export function dbArticleView(post: DbPost, isLiveSlug: (slug: string) => boolea
     heroHtml: post.image
       ? `<img src="${escapeHtml(post.image)}" alt="${escapeHtml(post.imageAlt || post.title)}" class="img-fluid rounded border w-100" width="1200" height="675" fetchpriority="high" decoding="async">`
       : "",
-    tocHtml: toc.map(t => `<li class="mb-1"><a href="#${t.id}" class="text-decoration-none">${escapeHtml(t.label)}</a></li>`).join(""),
+    tocHtml: toc.map(t => `<li class="mb-1"><a href="#${escapeHtml(t.id)}" class="text-decoration-none">${escapeHtml(t.label)}</a></li>`).join(""),
     bodyHtml: unlinkDeadBlogLinks(html, isLiveSlug),
   };
 }

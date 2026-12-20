@@ -69,8 +69,8 @@ const cells = (line: string) => line.trim().slice(1, -1).split("|").map(cell => 
 export function renderArticle(content = ""): { html: string; toc: TocEntry[]; faqs: FaqEntry[] } {
   if (isHtmlContent(content)) {
     const html = stripHtmlMarker(content).replace(/<script\b[\s\S]*?<\/script>/gi, "");
-    const toc = [...html.matchAll(/<h2[^>]*?(?:id="([^"]+)")?[^>]*>([\s\S]*?)<\/h2>/gi)].map(([, id, label]) => ({
-      id: id || headingId(label),
+    const toc = [...html.matchAll(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/gi)].map(([, attributes, label]) => ({
+      id: attributes.match(/\s+id\s*=\s*(["'])(.*?)\1/i)?.[2] || headingId(label),
       label: label.replace(/<[^>]+>/g, "").trim(),
     }));
     return { html, toc, faqs: [] };

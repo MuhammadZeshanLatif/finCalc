@@ -112,6 +112,7 @@ function gag_wordpress_post_rows(array $query = []) {
             'seo_title' => get_post_meta($article->ID, '_gag_seo_title', true),
             'seo_description' => get_post_meta($article->ID, '_gag_seo_description', true),
             'social_description' => get_post_meta($article->ID, '_gag_social_description', true),
+            'canonical_url' => get_post_meta($article->ID, '_gag_canonical_url', true),
             'calc_link' => get_post_meta($article->ID, '_gag_calc_link', true),
             'tags' => is_wp_error($tags) ? [] : $tags,
             'status' => 'published',
@@ -147,7 +148,7 @@ function gag_cutover_screen() {
     if (!current_user_can('manage_options')) wp_die('Access denied.');
     $site = untrailingslashit(site_url());
     $home = substr($site, 0, -strlen('/wordpress'));
-    $correct_path = str_ends_with($site, '/wordpress');
+    $correct_path = substr($site, -strlen('/wordpress')) === '/wordpress';
     $marker = gag_site_root() . '/.wordpress-live';
     if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['gag_import_posts'])) {
         check_admin_referer('gag_import');
@@ -162,13 +163,21 @@ function gag_cutover_screen() {
         check_admin_referer('gag_cutover');
         if (!$correct_path || !get_option('gag_posts_imported') || !is_file(gag_site_root() . '/index.html') || !is_file(gag_site_root() . '/blog-shell.html')) {
             echo '<div class="notice notice-error"><p>The Calculator build, /wordpress installation, and a completed post import are required.</p></div>';
-        } elseif (file_put_contents($marker, "wordpress\n", LOCK_EX) === false) {
-            echo '<div class="notice notice-error"><p>The public switch file could not be saved.</p></div>';
         } else {
+            $previous_options = [
+                'home' => get_option('home'),
+                'permalink_structure' => get_option('permalink_structure'),
+                'blog_public' => get_option('blog_public'),
+            ];
             update_option('home', $home);
             update_option('permalink_structure', '/blog/%postname%');
             update_option('blog_public', 1);
             flush_rewrite_rules(false);
+            if (file_put_contents($marker, "wordpress\n", LOCK_EX) === false) {
+                foreach ($previous_options as $key => $value) update_option($key, $value);
+                flush_rewrite_rules(false);
+                echo '<div class="notice notice-error"><p>The public switch file could not be saved.</p></div>';
+            }
         }
     }
     ?>
@@ -254,6 +263,7 @@ function gag_import_post_file(array $file) {
             foreach ($meta as $key => $field) {
                 if (!empty($record[$field])) update_post_meta($id, $key, sanitize_text_field($record[$field]));
             }
+            if (!empty($record['canonicalUrl'])) update_post_meta($id, '_gag_canonical_url', esc_url_raw($record['canonicalUrl']));
             if (!empty($record['guide'])) update_post_meta($id, '_gag_original_guide', gag_guide_fingerprint(get_post($id)));
             $result['created']++;
         }
